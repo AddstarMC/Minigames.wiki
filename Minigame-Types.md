@@ -18,8 +18,12 @@ Once this game type is won, all restore blocks and player changes made within th
 
 # Team Deathmatch
 ***
-(Info required)
+Team deathmatch is another type thats available. It was recently updated to use Minecrafts built in score boards and teams, allowing for server update without the loss of this game type.
+
+There are several score types that can be used in this game type, allowing for CTF, infection and deathmatch. Also lives can be set so you can make a game of last team standing.
 
 # Race
 ***
-(Info required)
+A basic combination of Single Player and Multiplayer in one. Players start as if it were a Multiplayer deathmatch Minigame, but checkpoints can be utilised as well as the finish sign.
+
+The first player to reach the finish sign at the end of the race wins.
