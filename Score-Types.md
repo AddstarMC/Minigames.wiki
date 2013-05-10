@@ -1,6 +1,7 @@
 Score types are used to set how a Minigame is played. Currently there are 4 score types available for use in deathmatch and team deathmatch. Single player and race do not need to use these score types as they have their own built in score type (or game play time).
 
 To set a score type:
+
 **/minigame set <MinigameName> scoretype <Name>**
 
 ##None
