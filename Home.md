@@ -9,6 +9,6 @@ Learn about the game types available in Minigames and how they should be used.
 
 Learn about the score types that are available in Minigames and how they should be used with the game types.
 
-[Minigame Regeneration](https://github.com/Razz0991/Minigames/wiki/Minigame-Regeneration)
+[Minigame Regeneration](https://github.com/Razz0991/Minigames/wiki/Minigame-Regeneration):
 
 Learn what the Minigame regenerator can do. This allows for player interaction within Minigames, including block placing, breaking and chests.
