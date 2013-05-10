@@ -2,7 +2,7 @@ Score types are used to set how a Minigame is played. Currently there are 4 scor
 
 To set a score type:
 
-**/minigame set <MinigameName> scoretype <Name>**
+**/minigame set [MinigameName] scoretype [Name]**
 
 ##None
 
