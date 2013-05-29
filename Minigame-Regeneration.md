@@ -11,4 +11,26 @@ Basically almost anything the player does while in a Minigame will be reverted o
 
 ## Advanced Regeneration
 
-Information soon.
+If you require more complex regeneration, such as pistons that aren't directly interacted with by a player or TNT or Creeper explosions, there are more advanced ways to regenerate a Minigame.
+
+### Restore Blocks
+
+Restore blocks are mainly used for Droppers, Hoppers and Dispensers since they are mostly controlled by redstone. TNT currently must also be a restore block due to the fact that Bukkit currently has no event to control when a TNT block is about to be ignited.
+
+To create a restore block, stand on the block and type:
+
+_/minigame set \<Minigame\_Name> restoreblock add \<Name>
+
+This will add a restore block to the Minigame using the name specified. This is not the name of the block you wish to add, this is just a reference name in the event you need to remove this restore block later. Alternatively you can look at the block you wish to add and add the parameter _-l_ at the end of the above command to add the block you're looking at.
+
+### Regeneration Areas
+
+Sometimes things are hard to predict and are not directly interfered with by a player. For this there are also regeneration areas. These can be used for things like fire, lava and water spread, tree growth, leaf decay and more. To create a regeneration area, stand at the top most corner of an arena and type:
+
+_/minigame set \<Minigame\_Name> regenarea 1_
+
+Then stand at the furthermost bottom corner and type:
+
+_/minigame set \<Minigame\_Name> regenarea 2_
+
+You've now created a regeneration area around your Minigame.
