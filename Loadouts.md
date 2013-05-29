@@ -1,4 +1,4 @@
-Loadouts tell Minigames what items are to be equipped to a player when they start a Minigame. Loadouts can be used in every Minigame type and are very extensive. They can be equipped by players using a loadout sign and can also be given individually to teams.
+Loadouts are basically like Kits from plugins like Essentials or Classes from some games. These tell Minigames what items are to be equipped to a player when they start a Minigame. Loadouts can be used in every Minigame type and are very extensive. They can be equipped by players using a loadout sign and can also be given individually to teams.
 
 ## Basic Loadouts
 
@@ -33,6 +33,10 @@ Basically simple names for some of the effect names (use underscores if theres a
 Alternatively you can use the effect ID if you're unable to get the name of the effect. This is **NOT** the same as the potion ID. A list of potion effects and IDs can be found [here](http://www.minecraftwiki.net/wiki/Potion_effects).
 
 To remove a potion effect, simply set the effect duration to 0. Make sure you enter the whole command though, including the modifier (you can just set that to 1, doesn't have to be the same as you set)
+
+### Special Items
+
+Armour and mob heads are considered special items that are automatically equipped when the loadout is given to the player. Mob heads (Zombie, Creeper, Skeleton, Player) are automatically placed on the players head along with armour being assigned to the correct slot. However, if multiple armour types are added to the loadout (for example, iron chest plate and diamond chest plate) the second item added will overwrite the first, so only one will actually be given to the player.
 
 ### Removing Items
 
