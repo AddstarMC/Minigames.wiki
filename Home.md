@@ -1,4 +1,12 @@
-Welcome to the Minigames wiki! Here is the basics about using Minigames (needs expanding).
+Welcome to the Minigames wiki! Here is the basics about using Minigames (needs expanding). I've tried to make each Minigame command as simple as possible to use. If you're unsure on how to use a command, simply type the command without any parameters and Minigames will show a brief description in chat on how to use the command. For example, if you're unsure on the commands for loadouts, simply type:
+
+_/minigame set \<Minigame\_Name> loadout_
+
+If unsure about the set commands available:
+
+_/minigame set_
+
+This applies to any command with more parameters.
 
 ## The Basics
 [Game Types](https://github.com/Razz0991/Minigames/wiki/Game-Types):
