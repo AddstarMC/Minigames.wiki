@@ -24,3 +24,7 @@ Learn about the vastness of Minigame loadouts and how to use them for your Minig
 [Minigame Regeneration](https://github.com/Razz0991/Minigames/wiki/Minigame-Regeneration):
 
 Learn what the Minigame regenerator can do. This allows for player interaction within Minigames, including block placing, breaking and chests.
+
+## Tutorials
+
+Coming soon
