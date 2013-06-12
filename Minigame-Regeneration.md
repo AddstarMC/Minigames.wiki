@@ -19,7 +19,7 @@ Restore blocks are mainly used for Droppers, Hoppers and Dispensers since they a
 
 To create a restore block, stand on the block and type:
 
-_/minigame set \<Minigame\_Name> restoreblock add \<Name>
+_/minigame set \<Minigame\_Name> restoreblock add \<Name>_
 
 This will add a restore block to the Minigame using the name specified. This is not the name of the block you wish to add, this is just a reference name in the event you need to remove this restore block later. Alternatively you can look at the block you wish to add and add the parameter _-l_ at the end of the above command to add the block you're looking at.
 
