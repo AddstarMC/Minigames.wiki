@@ -27,4 +27,6 @@ Learn what the Minigame regenerator can do. This allows for player interaction w
 
 ## Tutorials
 
-Coming soon
+[Introduction to Minigame Creation](https://github.com/Razz0991/Minigames/wiki/Introduction-to-Creating-Minigames)
+
+Learn the first steps into creating a Minigame.
