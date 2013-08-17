@@ -63,6 +63,18 @@ _/minigame set \<Minigame\_Name> loadout addpotion \<Effect\_Name OR EffectID> \
 
 And so on. Basically to modify any additional loadout, add the _-l_ parameter to the end and add the loadouts name.
 
+### Loadout Permissions
+
+You may want to let only specific people use a loadout. To do so, use the following command:
+
+_/minigame set \<Minigame\_Name> loadout usepermissions \<LoadoutName> \<true/false>_
+
+Then you may give players the following permission:
+
+_minigame.loadout.\<loadoutname>_
+
+The loadout name must be in lowercase (even if the loadouts name has uppercase letters). Also excluding the \<> around the loadout name.
+
 ### Removing a Custom Loadout
 
 If you need to remove a loadout from a Minigame use the following command:
