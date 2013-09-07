@@ -1,6 +1,10 @@
 All Minigame commands are listed here, including the set commands. More information is given executing the base command, for example:
 
-/minigame globalloadout
+///minigame globalloadout//
+
+or
+
+///minigame set <MinigameName> loadout//
 
 Will list aliases and all the sub commands available.
 
