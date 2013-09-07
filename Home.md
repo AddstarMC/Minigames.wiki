@@ -9,6 +9,10 @@ _/minigame set_
 This applies to any command with more parameters.
 
 ## The Basics
+[The Commands](https://github.com/Razz0991/Minigames/wiki/Commands):
+
+All the commands that are available in Minigames are listed here. These include the permissions needed to execute them.
+
 [Game Types](https://github.com/Razz0991/Minigames/wiki/Game-Types):
 
 Learn about the game types available in Minigames and how they should be used.
