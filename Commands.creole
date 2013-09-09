@@ -29,6 +29,7 @@ Will list aliases and all the sub commands available.
 |**deniedcommand**\\/minigame deniedcommand add <Command>\\/minigame deniedcommand remove <Command>\\/minigame deniedcommand list\\|Sets commands to be disabled when playing a Minigame. (eg: home or spawn)|minigame.deniedcommands|
 |**globalloadout**\\/minigame globalloadout <loadoutName>|Creates, edits, deletes and lists global loadouts. Custom loadouts can be equipt via [Loadout] signs.\\Typing "ME" in capital letters in the add command will add all the items in your inventory for that loadout.\\Typing "SELECTED" or "SLOT" in capital letters in the add command will add the item you are holding to the loadout.\\Note: Loadout names are case sensitive.\\http://github.com/Razz0991/Minigames/wiki/Loadouts|minigame.globalloadout|
 |**spectate**\\/minigame spectate <Minigame>\\|Allows a player to force spectate a Minigame.|minigame.spectate|
+|**player**\\/minigame player <PlayerName>\\/minigame player list\\|Tells you what Minigame a player is playing and other useful information or lists all players currently playing Minigames. (Added in 1.5.3)|minigame.player|
 
 === Set Commands ===
 |=Command|=Description|=Permission|
@@ -74,3 +75,4 @@ Will list aliases and all the sub commands available.
 |**lives**\\/minigame set <Minigame> lives <number>\\|Sets the amount of lives a player has in the Minigame. If they run out, they are booted from the game. 0 means unlimited.|minigame.set.lives|
 |**defaultwinner**\\/minigame set <Minigame> defaultwinner <Parameter>\\|Sets which team will win when the timer expires and neither team has won. (Useful for attack/defend modes of CTF) (Default: none).|minigame.set.defaultwinner|
 |**allowenderpearls**\\/minigame set <Minigame> allowenderpearls <true / false>\\|Sets whether players can use enderpearls in a Minigame. (Available in 1.5.3)|minigame.set.allowenderpearls|
+|**starttime**\\/minigame set <Minigame> starttime <Time>\\|Overrides the default game start timer in the lobby after waiting for players time has expired or maximum players are reached. If time is 0 then the default time is used. (Default: 0) (Available in 1.5.3)|minigame.set.starttime|
