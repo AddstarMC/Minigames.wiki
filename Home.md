@@ -29,6 +29,12 @@ Learn about the vastness of Minigame loadouts and how to use them for your Minig
 
 Learn what the Minigame regenerator can do. This allows for player interaction within Minigames, including block placing, breaking and chests.
 
+## Helpful Information
+
+[Potion Effect Names](https://github.com/Razz0991/Minigames/wiki/Potion-Effects)
+
+A list of potion effect names, the IDs will be removed in future versions. (Details inside)
+
 ## Tutorials
 
 [Introduction to Minigame Creation](https://github.com/Razz0991/Minigames/wiki/Introduction-to-Creating-Minigames)
