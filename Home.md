@@ -40,3 +40,7 @@ A list of potion effect names, the IDs will be removed in future versions. (Deta
 [Introduction to Minigame Creation](https://github.com/Razz0991/Minigames/wiki/Introduction-to-Creating-Minigames)
 
 Learn the first steps into creating a Minigame.
+
+[Infection Tutorial](https://github.com/Razz0991/Minigames/wiki/Infection-Tutorial)
+
+Learn about setting up an Infection Minigame. Make sure you view the Introduction to Minigame Creation (above) first.
