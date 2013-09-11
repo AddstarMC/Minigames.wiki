@@ -1,0 +1,41 @@
+Before starting this tutorial, I suggest you read the first tutorial, [Introduction to Creating Minigames](https://github.com/Razz0991/Minigames/wiki/Introduction-to-Creating-Minigames) (click the link to view). This will tell you the basics of setting up a Minigame.
+
+### Step 1: Preparing the Minigame
+
+Once you've understood the basics, its fairly simple to get started. Firstly create a Minigame with the gametype "TeamDM" and the score type "Infection". To do this use the following commands:
+
+_/minigame create MyInfectionMinigame teamdm_
+
+_/minigame set MyInfectionMinigame scoretype infection_
+
+### Step 2: Set up the required locations
+
+For an infection Minigame, you require a lobby, team start locations, a quit position and an end position. To learn about setting these up, follow the tutorial at the top of the page. It is suggested you use team specific spawn points so the infected won't start next to survivors.
+
+### Step 3: Assigning the loadouts
+
+Balancing an infection game is quite hard to do. My first infection game (made during the creation of the score type) took several attempts to get balanced correctly so the infected had an even chance against the survivors.
+
+What I ended up going with was a powerful 1 hit kill bow for the survivors with a weak knockback sword and about 24 arrows. For the infected, I gave them a powerful 2 hit diamond sword with an unlimited potion of swiftness 2 and unlimited jump boost 2.
+
+For detailed information on setting up loadouts, [click here](https://github.com/Razz0991/Minigames/wiki/Loadouts).
+
+### Step 4: Game specific settings
+
+For an infection game to work correctly, you need to set up a couple of things. Firstly you'll need to set the default winner to blue team, to do this do:
+
+_/minigame set MyInfectionMinigame defaultwinner blue_
+
+And you will also need a timer for the infected to win, for this you will need to do:
+
+_/minigame set MyInfectionMinigame timer \<time length>_
+
+Putting "m" at the end of the time length will make the number input use Minutes instead of seconds.
+
+Of course this is one option for infection. You could also set the game so the players have only 1 life so if they die they quit (leaving it as a last team standing type game).
+
+### Step 5: Enable the Minigame
+
+Make sure you enable the Minigame before you try join. Also don't forget to set up the minimum and maximum players that can play the game. Infection currently selects 18% of the players in the Minigame to be the initial infected, so more players means more Infected.
+
+There are also lots of options that can be changed within Infection, make sure you look through _/minigame info \<Minigame>_ to see whats available.
