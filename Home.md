@@ -33,7 +33,7 @@ Learn what the Minigame regenerator can do. This allows for player interaction w
 
 [Potion Effect Names](https://github.com/Razz0991/Minigames/wiki/Potion-Effects)
 
-A list of potion effect names, the IDs will be removed in future versions. (Details inside)
+A list of potion effect names, the IDs have been removed in the current version. (Details inside)
 
 ## Tutorials
 
