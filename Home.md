@@ -13,7 +13,7 @@ This applies to any command with more parameters.
 
 All the commands that are available in Minigames are listed here. These include the permissions needed to execute them.
 
-[Game Types](https://github.com/Razz0991/Minigames/wiki/Game-Types):
+[Game Types](https://github.com/Razz0991/Minigames/wiki/MiniGame-Types):
 
 Learn about the game types available in Minigames and how they should be used.
 
