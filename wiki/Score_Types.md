@@ -27,21 +27,23 @@ Kills
 -----
 
 This is for PvP type Minigames and can be used in both Free For All and
-Teams [Game Types](/wiki/Game_Type "wikilink"). The players or teams score
-will be increased for every player kill. The score limit can also be set
-for this, using minscore and maxscore settings. If no max score is set,
-it will be up to the Minigame timer to complete the game, and whoever or
-whichever team has the largest score at the end of this time will win.
+Teams [Minigame Types](/wiki/Minigame_Types "wikilink"). The players or teams
+score will be increased for every player kill. The score limit can also
+be set for this, using minscore and maxscore settings. If no max score
+is set, it will be up to the Minigame timer to complete the game, and
+whoever or whichever team has the largest score at the end of this time
+will win.
 
 CTF
 ---
 
 This is the capture the flag score type that can be used in Free For All
-and Teams [Game Types](/wiki/Game_Type "wikilink"). There are 3 flags that can
-be used in this type, the red flag, the blue flag and the neutral flag.
-The red and blue flags can only be taken by the opposing teams, and can
-only be used in team deathmatch. The neutral flag can be taken by any
-player and can be used in both deathmatch and team deathmatch.
+and Teams [Minigame Types](/wiki/Minigame_Types "wikilink"). There are 3 flags
+that can be used in this type, the red flag, the blue flag and the
+neutral flag. The red and blue flags can only be taken by the opposing
+teams, and can only be used in team deathmatch. The neutral flag can be
+taken by any player and can be used in both deathmatch and team
+deathmatch.
 
 Teams can capture the enemy flag on their own flag, or they can use a
 Minigame capture sign, which can also be assigned to red, blue and
@@ -53,10 +55,9 @@ red capture sign)
 Infection
 ---------
 
-This score type can only be used in the Teams [Game
-Type](/wiki/Game_Type "wikilink"), as it requires red and blue teams to use.
-Team join signs also cannot be used in this mode as they only work for
-balancing standard team Minigames.
+This score type can only be used in the Teams Minigame Type, as it
+requires red and blue teams to use. Team join signs also cannot be used
+in this mode as they only work for balancing standard team Minigames.
 
 When an infection game starts, 18% of the players that are currently
 playing that Minigame will be automatically assigned to the infected
