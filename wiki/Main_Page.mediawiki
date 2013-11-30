@@ -1,9 +1,12 @@
-'''MediaWiki has been successfully installed.'''
+Welcome to the Minigames Wiki! The home of everything to do with Minigames. This wiki is still under construction, and is needing a lot more information.
 
-Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
-
-== Getting started ==
-* [//www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
-* [//www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
-* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
-* [//www.mediawiki.org/wiki/Localisation#Translation_resources Localise MediaWiki for your language]
+{| style="width:50%; font-size:20px" class="wikitable"
+! The Basics !! Tutorials
+|- style="font-size:13px"
+| [[Minigame Types]]
+| Nothing here yet!
+|- style="font-size:13px"
+| [[Minigame Tool]]
+|- style="font-size:13px"
+| [[Score Types]]
+|}

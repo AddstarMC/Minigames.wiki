@@ -4,19 +4,14 @@ permalink: wiki/Main_Page/
 layout: wiki
 ---
 
-**MediaWiki has been successfully installed.**
+Welcome to the Minigames Wiki! The home of everything to do with
+Minigames. This wiki is still under construction, and is needing a lot
+more information.
 
-Consult the \[//meta.wikimedia.org/wiki/Help:Contents User's Guide\] for
-information on using the wiki software.
+| The Basics                                  | Tutorials         |
+|---------------------------------------------|-------------------|
+| [Minigame Types](/wiki/Minigame_Types "wikilink") | Nothing here yet! |
+| [Minigame Tool](/wiki/Minigame_Tool "wikilink")   |
+| [Score Types](/wiki/Score_Types "wikilink")       |
 
-Getting started
----------------
-
--   \[//www.mediawiki.org/wiki/Manual:Configuration\_settings
-    Configuration settings list\]
--   \[//www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ\]
--   [MediaWiki release mailing
-    list](https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce)
--   \[//www.mediawiki.org/wiki/Localisation\#Translation\_resources
-    Localise MediaWiki for your language\]
 
