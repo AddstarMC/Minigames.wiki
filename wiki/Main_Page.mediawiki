@@ -7,6 +7,7 @@ Welcome to the Minigames Wiki! The home of everything to do with Minigames. This
 | [[Introduction to Creating Minigames]]
 |- style="font-size:13px"
 | [[Minigame Tool]]
+| [[Infection Tutorial]]
 |- style="font-size:13px"
 | [[Score Types]]
 |}
