@@ -7,7 +7,8 @@ layout: wiki
 One of the new features that was added in Minigames 1.6.0 is the
 Minigame tool. This was created in the purpose of simplifying location
 selections, instead of complicated commands with no visual help. The
-Minigame tool has the following modes, each can be selected via
+Minigame tool has the following modes, each can be selected via:
+
 “*/minigame tool <Mode>*”:
 
 -   Start
@@ -21,9 +22,10 @@ Minigame tool has the following modes, each can be selected via
 Along with these modes, there are also visual selection helpers. Once in
 one of the modes, simply type “*/minigame tool select*” and the
 area/locations assigned to that mode will be visually represented with
-skulls for locations or a diamond block outline of the area. Typing
-“*/minigame tool deselect*” will deselect anything selected in the
-current mode.
+skulls for locations or a diamond block outline of the area.
+
+Typing “*/minigame tool deselect*” will deselect anything selected in
+the current mode.
 
 Creating/Removing start points
 ------------------------------
