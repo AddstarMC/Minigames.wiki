@@ -4,7 +4,7 @@ Welcome to the Minigames Wiki! The home of everything to do with Minigames. This
 ! The Basics !! Tutorials
 |- style="font-size:13px"
 | [[Minigame Types]]
-| Nothing here yet!
+| [[Introduction to Creating Minigames]]
 |- style="font-size:13px"
 | [[Minigame Tool]]
 |- style="font-size:13px"
