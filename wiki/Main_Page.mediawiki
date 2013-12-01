@@ -10,4 +10,6 @@ Welcome to the Minigames Wiki! The home of everything to do with Minigames. This
 | [[Infection Tutorial]]
 |- style="font-size:13px"
 | [[Score Types]]
+|- style="font-size:13px"
+| [[Minigame Signs]]
 |}
