@@ -13,7 +13,18 @@ contain special settings that can be applied per loadout.
 The Loadout Menu
 ----------------
 
-***TODO***.
+<img src="LoadoutSlots.jpg" title="fig:The Loadout slots in the menu" alt="The Loadout slots in the menu" width="200" />
+The loadout menu is a new feature in 1.6.0 and is now the only way to
+customise a loadout. The feature of the loadout menu is being able to
+assign items to any slot you wish. This includes adding a block to the
+helmet slot instead of armour. The layout of the loadout menu is
+semi-inverted to the regular loadout. The hotbar is at the very top,
+from the second row down of the loadout menu is the upper section of the
+standard inventory. Finally, the first four slots in the bottom section
+of the loadout menu are for armour, starting at helmet and ending at
+feet. There are also 3 buttons in the menu to modify the loadouts
+settings. The chest is for general settings, the water bottle is for
+potion effects and the redstone torch is to return to the previous menu.
 
 Loadout Settings
 ----------------
