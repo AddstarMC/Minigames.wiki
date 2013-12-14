@@ -1,4 +1,9 @@
-Welcome to the Minigames Wiki! The home of everything to do with Minigames. This wiki is still under construction, and is needing a lot more information.
+Welcome to the Minigames Wiki! The home of everything to do with Minigames. This wiki is still under construction, and is in need of expanding.
+
+Minigames was created for players to play games within a server and win prizes for completion, also to let players play PvP games without the risk of losing their hard earned items and XP. Minigames also reward players for completing each Minigame, or with PvP Minigames, the player can be rewarded with 'bets' that players make before they start the Minigame. These bets can be in Economy money or preset items.
+
+These Minigames can be created in any style the player wishes, for example, parkour jump puzzles, mazes and treasure hunts. As well as PvP games like CTF, races and more. You are given a lot of options to add to each Minigame individually, so they are all completely customisable.
+
 <div style="width:100%;height:300px">
   <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 === The Basics ===
