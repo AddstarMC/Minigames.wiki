@@ -10,8 +10,8 @@ easy to follow more tutorials and create other Minigames. This tutorial
 will just tell you the basic use of Minigames, and you can expand to
 other tutorials from here.
 
-Using the Menu
---------------
+Using the Menu and Minigame Tool
+--------------------------------
 
 Using Commands
 --------------
