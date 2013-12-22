@@ -3,7 +3,7 @@ Creating a Minigame is fairly simple and all Minigame types follow the same basi
 
 ==Using the Menu==
 
-''Needs information''
+{{Incomplete}}
 
 ==Using Commands==
 ===Step 1: Creating the Minigame Arena===

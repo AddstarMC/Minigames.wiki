@@ -13,8 +13,6 @@ other tutorials from here.
 Using the Menu
 --------------
 
-*Needs information*
-
 Using Commands
 --------------
 
