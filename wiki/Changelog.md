@@ -6,6 +6,122 @@ layout: wiki
 
 This page shows a complete changelog of Minigames since it was released.
 
+Minigames 1.6
+-------------
+
+### Version 1.6.0
+
+-   **Additions:**
+    -   Added language compatibility. [Click
+        Here](/wiki/Localizations "wikilink") for a tutorial on setting them
+        up.
+    -   Added score [command](/wiki/Commands "wikilink").
+    -   Added teleport [command](/wiki/Commands "wikilink").
+    -   Added Multiplayer checkpoints option. Allows players to use /mgm
+        revert while in a Multiplayer game.
+    -   Added scoreboard [command](/wiki/Commands "wikilink") (SQL stored data
+        only!)
+    -   Added enable all [command](/wiki/Commands "wikilink") (/minigame
+        enableall \[excludedMinigame(s)...\])
+    -   Added disable all [command](/wiki/Commands "wikilink") (/minigame
+        disableall \[excludedMinigame(s)...\])
+-   **Fixes:**
+    -   Fixed stored checkpoints not storing death count for SQL.
+    -   Fixed bypass that allowed players to create Minigame signs
+        without permission.
+    -   Fixed death null pointer exception.
+    -   Fixed possible error with loading player saves.
+    -   Fixed more NPC errors.
+    -   Fixed corrupt Minigame files stopping other Minigames from
+        working. Will print relevant information to the console if
+        problem occurs.
+    -   Fixed stored player data storing more than 20 hp (causing an
+        error).
+    -   Fixed falling blocks not always rolling back.
+    -   Fixed loadout item duplication.
+    -   Fixed enderpearls not being rolled back after game end (letting
+        people teleport into the game once its over).
+-   **Changes:**
+    -   Changed /minigame list command to be OP by default.
+    -   Changed end command, it is now more compatible with teams.
+    -   Changed Game Type names. SP -&gt; Singleplayer, DM -&gt;
+        Free\_For\_All, TeamDM -&gt; Teams, TH -&gt; Treasure\_Hunt. All
+        games will be automatically switched to the new name convention.
+    -   Removed Race game type, now uses free for all with checkpoints
+        turned on. All old race game types will automatically be
+        switched to the new setup.
+    -   Optimised some code.
+    -   Start command can now force start a Minigame.
+
+<!-- -->
+
+-   **Improved SQL data**
+    -   More player data is now stored to SQL (including when the player
+        quits a game).
+    -   Added failure count
+    -   Added best score
+    -   Added least time
+    -   Added least reverts (“/minigame revert” usage)
+    -   Added total kills
+    -   Added total deaths
+    -   Added total reverts
+    -   Added total time
+    -   Added total score
+
+<!-- -->
+
+-   **Scoreboard [Signs](/wiki/Minigame_Signs "wikilink")**
+    -   Added Scoreboard Signs (SQL stored data only!)
+    -   Can be sorted by all SQL stored statistics.
+
+<!-- -->
+
+-   **New Menu System**
+    -   Can't remember all those commands? Well don't worry, I have
+        added a new Minigame edit menu that can be brought up by typing:
+        “/minigame edit <Minigame>”
+    -   Click Here<URL HERE> for detailed information on the menu
+        options.
+
+<!-- -->
+
+-   **Improved [Reward System](/wiki/Rewards "wikilink")**
+    -   You can now set multiple rewards to be given on initial
+        completion and secondary completion.
+    -   Each reward can have its own rarity (Very Common, Common,
+        Normal, Rare, Very Rare).
+    -   Money and Items are no longer given in unison as a reward, they
+        are now both part of the same reward system.
+    -   Treasure hunt now uses rewards system instead of loadouts,
+        enabling the use of item rarity in the treasure chests.
+
+<!-- -->
+
+-   **Added [Minigame Tool](/wiki/Minigame_Tool "wikilink")**
+    -   The Minigame tool can be used to set up locations without having
+        to type the command each time. Can be used for start locations,
+        restore area, restore blocks, floor degenerator and more.
+    -   [Click here](/wiki/Minigame_Tool "wikilink") for more information on
+        its usage.
+
+<!-- -->
+
+-   **Improved [Loadouts](/wiki/Loadouts "wikilink")**
+    -   You can now assign items to specific slots using the loadout
+        menu, including the armour slots.
+    -   Armour items are now no longer equipped automatically because of
+        this change.
+    -   Added loadout options, you can now toggle no fall damage and no
+        hunger per loadout.
+
+<!-- -->
+
+-   **Custom [Score Type](/wiki/Score_Types "wikilink")**
+    -   Added Custom Score Type. Replaces the “none” score type. The
+        custom score type allows for team auto balance unlike the
+        original. This is for the use of command blocks and will have
+        more functionality over time.
+
 Minigames 1.5
 -------------
 
