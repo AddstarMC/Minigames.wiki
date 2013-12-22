@@ -5,7 +5,7 @@ This page shows a complete changelog of Minigames since it was released.
 === Version 1.6.0 ===
 
 * '''Additions:'''
-** Added language compatibility. [[Localizations|Click Here]] for a tutorial on setting them up.
+** Added [[Localizations]].
 ** Added score [[Commands|command]].
 ** Added teleport [[Commands|command]].
 ** Added Multiplayer checkpoints option. Allows players to use /mgm revert while in a Multiplayer game.
@@ -13,7 +13,7 @@ This page shows a complete changelog of Minigames since it was released.
 ** Added enable all [[Commands|command]] (/minigame enableall [excludedMinigame(s)...])
 ** Added disable all [[Commands|command]] (/minigame disableall [excludedMinigame(s)...])
 * '''Fixes:'''
-** Fixed stored checkpoints not storing death count for SQL.
+** Fixed stored checkpoints not storing death count and flags for SQL.
 ** Fixed bypass that allowed players to create Minigame signs without permission.
 ** Fixed death null pointer exception.
 ** Fixed possible error with loading player saves.

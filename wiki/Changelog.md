@@ -12,9 +12,7 @@ Minigames 1.6
 ### Version 1.6.0
 
 -   **Additions:**
-    -   Added language compatibility. [Click
-        Here](/wiki/Localizations "wikilink") for a tutorial on setting them
-        up.
+    -   Added [Localizations](/wiki/Localizations "wikilink").
     -   Added score [command](/wiki/Commands "wikilink").
     -   Added teleport [command](/wiki/Commands "wikilink").
     -   Added Multiplayer checkpoints option. Allows players to use /mgm
@@ -26,7 +24,8 @@ Minigames 1.6
     -   Added disable all [command](/wiki/Commands "wikilink") (/minigame
         disableall \[excludedMinigame(s)...\])
 -   **Fixes:**
-    -   Fixed stored checkpoints not storing death count for SQL.
+    -   Fixed stored checkpoints not storing death count and flags for
+        SQL.
     -   Fixed bypass that allowed players to create Minigame signs
         without permission.
     -   Fixed death null pointer exception.
