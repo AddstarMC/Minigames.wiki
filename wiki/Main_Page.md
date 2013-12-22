@@ -43,7 +43,7 @@ each Minigame individually, so they are all completely customisable.
 
 **Current Version:** [1.6.0](/wiki/Changelog "wikilink")
 
-**Development Version:** [1.6.0-b37](/wiki/Development_Changelog "wikilink")
+**Development Version:** [1.6.0-b38](/wiki/Development_Changelog "wikilink")
 
 </div>
 </div>
