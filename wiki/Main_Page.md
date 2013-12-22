@@ -27,7 +27,7 @@ each Minigame individually, so they are all completely customisable.
 |                                             |                                           |                                       |
 |---------------------------------------------|-------------------------------------------|---------------------------------------|
 | [Minigame Types](/wiki/Minigame_Types "wikilink") | [Minigame Tool](Minigame_Tool "wikilink") | [Score Types](Score_Types "wikilink") |
-| [Minigame Signs](/wiki/Minigame_Signs "wikilink") |
+| [Minigame Signs](/wiki/Minigame_Signs "wikilink") | [Commands](Commands "wikilink")           | [Permissions](Permissions "wikilink") |
 
 </div>
 <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
