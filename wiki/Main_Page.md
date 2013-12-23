@@ -49,8 +49,7 @@ each Minigame individually, so they are all completely customisable.
 [1.6.0-b39](http://jenkins.addstar.com.au/job/Minigames/)
 
 **NOTICE:** Development versions are not approved by the BukkitDev team
-and may cause issues with created Minigames or breaking them. Use at
-your own risk!
+and may break or cause issues with your Minigames. Use at your own risk!
 
 </div>
 </div>
