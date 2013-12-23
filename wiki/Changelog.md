@@ -75,7 +75,7 @@ Minigames 1.6
 
 <!-- -->
 
--   **New Menu System**
+-   **New [Menu System](/wiki/Menu_System "wikilink")**
     -   Can't remember all those commands? Well don't worry, I have
         added a new Minigame edit menu that can be brought up by typing:
         “/minigame edit <Minigame>”
