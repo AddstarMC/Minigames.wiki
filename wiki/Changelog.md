@@ -79,8 +79,6 @@ Minigames 1.6
     -   Can't remember all those commands? Well don't worry, I have
         added a new Minigame edit menu that can be brought up by typing:
         “/minigame edit <Minigame>”
-    -   Click Here<URL HERE> for detailed information on the menu
-        options.
 
 <!-- -->
 

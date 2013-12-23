@@ -49,7 +49,6 @@ This page shows a complete changelog of Minigames since it was released.
 
 * '''New [[Menu System]]'''
 ** Can't remember all those commands? Well don't worry, I have added a new Minigame edit menu that can be brought up by typing: "/minigame edit <Minigame>"
-** Click Here<URL HERE> for detailed information on the menu options.
 
 * '''Improved [[Rewards|Reward System]]'''
 ** You can now set multiple rewards to be given on initial completion and secondary completion.
