@@ -45,7 +45,12 @@ each Minigame individually, so they are all completely customisable.
 
 **Current Version:** [1.6.0](/wiki/Changelog "wikilink")
 
-**Development Version:** [1.6.0-b39](/wiki/Development_Changelog "wikilink")
+**Development Version:**
+[1.6.0-b39](http://jenkins.addstar.com.au/job/Minigames/)
+
+**NOTICE:** Development versions are not approved by the BukkitDev team
+and may cause issues with created Minigames or breaking them. Use at
+your own risk!
 
 </div>
 </div>

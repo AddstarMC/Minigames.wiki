@@ -36,6 +36,8 @@ These Minigames can be created in any style the player wishes, for example, park
 === Version History ===
 '''Current Version:''' [[Changelog|1.6.0]]
 
-'''Development Version:''' [[Development Changelog|1.6.0-b39]]
+'''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.6.0-b39]
+
+'''NOTICE:''' Development versions are not approved by the BukkitDev team and may cause issues with created Minigames or breaking them. Use at your own risk!
   </div>
 </div>
