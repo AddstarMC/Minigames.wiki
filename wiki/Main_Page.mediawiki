@@ -36,6 +36,6 @@ These Minigames can be created in any style the player wishes, for example, park
 === Version History ===
 '''Current Version:''' [[Changelog|1.6.0]]
 
-'''Development Version:''' [[Development Changelog|1.6.0-b38]]
+'''Development Version:''' [[Development Changelog|1.6.0-b39]]
   </div>
 </div>
