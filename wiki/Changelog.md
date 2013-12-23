@@ -14,15 +14,14 @@ Minigames 1.6
 -   **Additions:**
     -   Added [Localizations](/wiki/Localizations "wikilink").
     -   Added score [command](/wiki/Commands "wikilink").
-    -   Added teleport [command](/wiki/Commands "wikilink").
+    -   Added teleport command.
     -   Added Multiplayer checkpoints option. Allows players to use /mgm
         revert while in a Multiplayer game.
-    -   Added scoreboard [command](/wiki/Commands "wikilink") (SQL stored data
-        only!)
-    -   Added enable all [command](/wiki/Commands "wikilink") (/minigame
-        enableall \[excludedMinigame(s)...\])
-    -   Added disable all [command](/wiki/Commands "wikilink") (/minigame
-        disableall \[excludedMinigame(s)...\])
+    -   Added scoreboard command (SQL stored data only!)
+    -   Added enable all command (/minigame enableall
+        \[excludedMinigame(s)...\])
+    -   Added disable all command (/minigame disableall
+        \[excludedMinigame(s)...\])
 -   **Fixes:**
     -   Fixed stored checkpoints not storing death count and flags for
         SQL.
