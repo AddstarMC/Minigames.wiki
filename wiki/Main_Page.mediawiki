@@ -28,6 +28,7 @@ These Minigames can be created in any style the player wishes, for example, park
 | [[Introduction to Creating Minigames]]
 | [[Infection Tutorial]]
 |-
+| [[Race Tutorial]]
 | [[Treasure Hunt Tutorial]]
 |}
   </div>

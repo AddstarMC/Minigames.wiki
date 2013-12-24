@@ -34,10 +34,10 @@ each Minigame individually, so they are all completely customisable.
 <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Tutorials
 
-|                                                                                     |                                                     |
-|-------------------------------------------------------------------------------------|-----------------------------------------------------|
-| [Introduction to Creating Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink") |
-| [Treasure Hunt Tutorial](/wiki/Treasure_Hunt_Tutorial "wikilink")                         |
+|                                                                                     |                                                             |
+|-------------------------------------------------------------------------------------|-------------------------------------------------------------|
+| [Introduction to Creating Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink")         |
+| [Race Tutorial](/wiki/Race_Tutorial "wikilink")                                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |
 
 </div>
 <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
