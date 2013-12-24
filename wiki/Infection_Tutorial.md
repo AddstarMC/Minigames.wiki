@@ -19,8 +19,8 @@ Firstly create a Minigame with the gametype “Teams” and the score type
 */minigame create MyInfectionMinigame teams*
 
 Alternatively, you can use the Minigame Menu to set the [Minigame
-Type](/wiki/Minigame_Type "wikilink") and [Score Type](Score_Type "wikilink").
-(*/minigame edit MyInfectionMinigame*)
+Type](/wiki/Minigame_Types "wikilink") and [Score
+Type](/wiki/Score_Types "wikilink"). (*/minigame edit MyInfectionMinigame*)
 
 */minigame set MyInfectionMinigame scoretype infection*
 

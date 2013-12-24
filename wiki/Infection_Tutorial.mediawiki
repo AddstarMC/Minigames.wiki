@@ -6,7 +6,7 @@ Once you've understood the basics, its fairly simple to get started. Firstly cre
 
 ''/minigame create MyInfectionMinigame teams''
 
-Alternatively, you can use the Minigame Menu to set the [[Minigame Type]] and [[Score Type]]. (''/minigame edit MyInfectionMinigame'')
+Alternatively, you can use the Minigame Menu to set the [[Minigame Types|Minigame Type]] and [[Score Types|Score Type]]. (''/minigame edit MyInfectionMinigame'')
 
 ''/minigame set MyInfectionMinigame scoretype infection''
 
