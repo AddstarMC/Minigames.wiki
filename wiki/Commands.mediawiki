@@ -45,6 +45,8 @@ Will list aliases and all the sub commands available. As of 1.6, the set command
 |-
 | '''quit'''
 | /minigame quit [Player]
+
+/minigame quit ALL [MinigameName]
 | Quits the player that issues the command or if a player name is inserted, the named player.
 | minigame.quit
 | q
