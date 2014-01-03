@@ -18,10 +18,8 @@ Minigames 1.6
     -   Added Multiplayer checkpoints option. Allows players to use /mgm
         revert while in a Multiplayer game.
     -   Added scoreboard command (SQL stored data only!)
-    -   Added enable all command (/minigame enableall
-        \[excludedMinigame(s)...\])
-    -   Added disable all command (/minigame disableall
-        \[excludedMinigame(s)...\])
+    -   Added enable all command
+    -   Added disable all command
 -   **Fixes:**
     -   Fixed stored checkpoints not storing death count and flags for
         SQL.
