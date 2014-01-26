@@ -96,6 +96,7 @@ General Commands
 | **scoreboard**    | /minigame scoreboard <Minigame> <Result Type> <asc/desc> \[limit\] \[-p <PlayerName>\] | Displays a scoreboard of the desired Minigame, SQL must be enabled!                                                                                                                                   | minigame.scoreboard     | N/A        |
 | **enableall**     | /minigame enableall \[ExcludedMinigame\]...                                            | Enables all Minigames, unless it's added to exclude list.                                                                                                                                             | minigame.enableall      | enall      |
 | **disableall**    | /minigame disableall \[ExcludedMinigame\]...                                           | Disables all Minigames, unless it's added to the exclude list.                                                                                                                                        | minigame.disableall     | disall     |
+| **save**          | /minigame save <Minigame>                                                              | Saves a Minigame to disk.                                                                                                                                                                             | minigame.save           | s          |
 
 Set Commands
 ------------
