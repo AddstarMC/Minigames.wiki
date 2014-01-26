@@ -2,6 +2,32 @@ This page shows a complete changelog of Minigames since it was released.
 
 == Minigames 1.6 ==
 
+=== Version 1.6.1 ===
+
+* '''Fixes:'''
+** Fixed being able to set start and player wait timers to 0.
+** Fixed player inventories sometimes not restoring after death.
+** Fixed error when setting an invalid Minigame type via command.
+** Fixed error when viewing the info for score types via command.
+** Fixed Minigame tool command error when trying to use a command if you don't have the tool.
+** Fixed the time taken to execute the inventory move item event. (Hopefully)
+** Fixed major issue with infection score type.
+** Fixed a problem with the scoreboard sorter.
+** Fixed a possible problem with the start command.
+** Fixed the create command so you can enter the Minigame Type again.
+** Fixed updater versions not comparing correctly (always asking to update).
+** Fixed possible problem with the language loader.
+** Fixed rewards not saving and loading correctly.
+** Fixed loading global loadouts causing an error in some cases.
+
+* '''Additions:'''
+** Added warning message when joining/leaving a game across worlds (It's not recommended to do so). These can be turned off in the main configs settings under "warnings".
+** Added save command (/minigame save <Minigame>)
+
+* '''Changes:'''
+** Improved SQL queries.
+** Removed SQLibrary Dependancy. Now runs SQL without it.
+
 === Version 1.6.0 ===
 
 * '''Additions:'''
