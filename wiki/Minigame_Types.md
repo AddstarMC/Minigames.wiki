@@ -72,3 +72,13 @@ hint command (*/minigame hint*) that will give them a personal clue to
 how close they are to the chest, along with all the current global clues
 that have already been given out. The player can only use this hint
 command once every 5 minutes so finding the treasure is still difficult.
+
+Items are added to the treasure hunt chest through the rewards system.
+Item rarity and item groups all work with the treasure hunt spawning so
+if a reward or group were set to very common, theres a high chance that
+it will appear several times in the treasure hunt chest. Treasure Hunt
+only uses the primary rewards for its treasure, adding anything to the
+secondary rewards is useless, as it will not check there. In previous
+versions, treasure hunt used the default loadout to create the random
+treasure. In this case, there was no item rarity or groups so many items
+had to be added to be considered common.
