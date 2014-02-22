@@ -1,0 +1,46 @@
+Minigames 위키에 오신것을 환영합니다! The home of everything to do with Minigames. 이 위키는 공사중이며, 아직 더 부족한 점이 많습니다.
+
+Minigames was created for players to play games within a server and win prizes for completion, also to let players play PvP games without the risk of losing their hard earned items and XP. Minigames also reward players for completing each Minigame, or with PvP Minigames, the player can be rewarded with 'bets' that players make before they start the Minigame. These bets can be in Economy money or preset items.
+
+These Minigames can be created in any style the player wishes, for example, parkour jump puzzles, mazes and treasure hunts. As well as PvP games like CTF, races and more. You are given a lot of options to add to each Minigame individually, so they are all completely customisable.
+
+<div style="width:100%;height:300px">
+  <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+=== 기본 ===
+{| class="wikitable" style="width:90%"
+|-
+| [[Minigame Types/ko|미니게임 종류]]
+| [[Minigame Tool/ko|미니게임 도구]]
+| [[Score Types/ko|점수 종류]]
+|-
+| [[Minigame Signs/ko|미니게임 표지판]]
+| [[Commands/ko|명령어]]
+| [[Permissions/ko|퍼미션]]
+|-
+| [[Menu System/ko|메뉴 시스템]]
+| [[Minigame Regeneration/ko|미니게임 재생성]]
+|}
+  </div>
+  <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+
+=== 자습서 ===
+{| class="wikitable" style="width:90%"
+|-
+| [[Introduction to Creating Minigames]]
+| [[Infection Tutorial]]
+|-
+| [[Race Tutorial]]
+| [[Treasure Hunt Tutorial]]
+|}
+  </div>
+  <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+
+=== 버전 히스토리 ===
+'''현재 버전:''' [[Changelog|1.6.1]]
+
+'''개발 버전:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.6.2-b71]
+
+'''NOTICE:''' Development versions are not approved by the BukkitDev team and may break or cause issues with your Minigames. Use at your own risk!
+  </div>
+</div>
+{{Languages|Main Page}}
