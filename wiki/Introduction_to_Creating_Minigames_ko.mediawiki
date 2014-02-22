@@ -127,4 +127,4 @@ Will tell you how the lives parameter works along with what arguments it require
 
 As said at the start, all Minigames follow the same basic setup. Once you learn to use this, the rest comes easily. There are so many options in Minigames and more are being added all the time. Doing the last few commands is the easiest way to find out how new functions work.
 
-{{Languages|Creating Introduction to Creating Minigames}}
+{{Languages|Introduction to Creating Minigames}}
