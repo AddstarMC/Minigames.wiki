@@ -43,3 +43,4 @@ These Minigames can be created in any style the player wishes, for example, park
 '''NOTICE:''' Development versions are not approved by the BukkitDev team and may break or cause issues with your Minigames. Use at your own risk!
   </div>
 </div>
+{{Languages|Main Page}}
