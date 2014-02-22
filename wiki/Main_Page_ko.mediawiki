@@ -26,7 +26,7 @@ These Minigames can be created in any style the player wishes, for example, park
 === 자습서 ===
 {| class="wikitable" style="width:90%"
 |-
-| [[Introduction to Creating Minigames]]
+| [[Introduction to Creating Minigames/ko|미니게임 만들기]]
 | [[Infection Tutorial]]
 |-
 | [[Race Tutorial]]

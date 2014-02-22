@@ -33,10 +33,10 @@ each Minigame individually, so they are all completely customisable.
 <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### 자습서
 
-|                                                                                     |                                                             |
-|-------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| [Introduction to Creating Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink")         |
-| [Race Tutorial](/wiki/Race_Tutorial "wikilink")                                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |
+|                                                                     |                                                             |
+|---------------------------------------------------------------------|-------------------------------------------------------------|
+| [미니게임 만들기](/wiki/Introduction_to_Creating_Minigames/ko "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink")         |
+| [Race Tutorial](/wiki/Race_Tutorial "wikilink")                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |
 
 </div>
 <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
