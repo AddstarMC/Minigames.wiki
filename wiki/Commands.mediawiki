@@ -256,7 +256,9 @@ pl
 |-
 | '''lobby'''
 | /minigame set <Minigame> lobby
-| Sets the lobby position of a Minigame to where you are standing.
+
+/minigame set <Minigame> lobby <canMove/canInteract/teleport> <playerWait/startWait> <true/false>
+| Sets the lobby position of a Minigame to where you are standing. You can also modify lobby settings using this command.
 | minigame.set.lobby
 | N/A
 |-
@@ -364,7 +366,7 @@ floordegen
 /minigame set <Minigame> restoreblock list
 
 /minigame set <Minigame> restoreblock clear
-| Adds, removes, lists or clears all restore blocks in a Minigame. Note: Only needed for blocks a player won't interact with (ie: Dispensers). You must be standing on the block to assign it, or type "-l" to assign it to what you are looking at.
+| Adds, removes, lists or clears all restore blocks in a Minigame. Note: Only needed for blocks a player won't interact with (ie: Dispensers). You must be standing on the block to assign it.
 | minigame.set.restoreblock
 | resblock
 
@@ -567,5 +569,25 @@ mpcp
 | /minigame set <Minigame> gametypename <Name>
 | Sets the name of the game type that displays when a player joins (Replacing "Singleplayer" and "Free For All"). Typing "null" will remove the name.
 | minigame.set.gametypename
+| N/A
+|-
+| '''spmaxplayers'''
+| /minigame set <Minigame> spmaxplayers <true/false>
+| Sets whether a singleplayer game should have max players or not. (Default: false)
+| minigame.set.spmaxplayers
+| N/A
+|-
+| '''displayname'''
+| /minigame set <Minigame> displayname <Some Displayname Here>
+| Sets the visible name for the Mingiame, unlike the actual name, this can include spaces and special characters. (setting it to "null" will remove the display name.)
+| minigame.set.displayname
+| dispname
+
+dname
+|-
+| '''regendelay'''
+| /minigame set <Minigame> regendelay <TimeInSeconds>
+| Sets the amount of time in seconds the Minigame Regenerator should wait before starting its regen. Useful for TNT explosions that could go off even after the games over. (Default: 0 seconds)
+| minigame.set.regendelay
 | N/A
 |}
