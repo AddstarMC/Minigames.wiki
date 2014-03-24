@@ -2,6 +2,43 @@ This page shows a complete changelog of Minigames since it was released.
 
 == Minigames 1.6 ==
 
+=== Version 1.6.2 ===
+
+* **Fixes:**
+** Fixed not being able to set blue start points with Minigame tool.
+** Fixed global loadouts not being equipped correctly.
+** Fixed not being able to deselect start points with the Minigame tool.
+** Fixed Minigame Type command not showing the treasure hunt type correctly.
+** Fixed lobby deaths causing players to respawn inside the game.
+** Fixed players being able to place or break blocks in the lobby.
+** Fixed start points not being saved correctly (Specifically when trying to remove them).
+** Fixed being able to join a game if no spawn points are set.
+** Fixed Minigame Tool not being able to right click air blocks (Easier to set start points now).
+** Fixed not being able to join a Minigame using a sign if its name was more than 16 characters in length.
+
+* **Changes:**
+** Regen/Degen areas can be removed by left clicking in those modes (as long as nothing is selected).
+** Improved player inventory saving, no longer lags the server upon startup. (All inventories are saved to their own YAML file, yes, it also updates the old YAML file.)
+** Improved stored checkpoint saving, no longer lags the server upon startup. (All old checkpoints stored are now saved to their own YAML file, yes, it also updates the old YAML file.)
+** Removed “/mg reload” for now, as it currently doesn’t work as intended and causes more issues. A full restart of the server is recommended instead.
+** Removed ‘-l’ parameter from the restore block command. Use the Minigame tool if you wish to click the block instead of standing on it.
+** BIG CHANGE: Full regeneration has now been added to regeneration areas. This means once the game ends, the full arena will be restored, allowing for TNT and other arena damaging things to work perfectly fine (Also redstone contraptions fully reset).
+** Optimised Minigame events. Not as many registered as there were before.
+** Stats are no longer recorded if Minigame is finished while its disabled.
+** Rewards are no longer given if a Minigame is finished while it is disabled.
+** Rewrote Join, Quit and End functions, fixing a heap of bugs and improving its reliability.
+** Stopped preventing death on life enabled games and at the end of a game or on the last life of a player.
+** Players are now invincible while in a Minigame lobby.
+
+* **Additions:**
+** Added singleplayer max player limit setting (Next to max players in the menu or /mg set <Minigame> spmaxplayers <true/false>)
+** Added tab completion to all commands.
+** Added join disabled Minigame permission. Allows you to test a game before making it public.
+** Added partial name matching to Minigame names. (Fixes 16 character limit on signs).
+** Added display names to Minigames. These will only appear in the chat where applicable, for example on join, quit and end. You must still join and edit a game by its actual name.
+** Added new options for Minigame lobbys, such as when to teleport (if at all), whether players can interact and if they can move.
+** Added regeneration delay, holds off regeneration (and prevents players from joining) for a set amount of time.
+
 === Version 1.6.1 ===
 
 * '''Fixes:'''
