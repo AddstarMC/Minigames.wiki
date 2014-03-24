@@ -83,12 +83,6 @@ Will list aliases and all the sub commands available. As of 1.6, the set command
 | minigame.help
 | N/A
 |-
-| '''reload'''
-| /minigame reload
-| Reloads the Minigames config files.
-| minigame.reload
-| N/A
-|-
 | '''list'''
 | /minigame list
 | Lists all the Minigames.
