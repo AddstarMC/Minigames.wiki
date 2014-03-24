@@ -4,6 +4,12 @@ permalink: wiki/Minigame_Regeneration/
 layout: wiki
 ---
 
+Minigames 1.6.2
+---------------
+
+Pre Minigames 1.6.2
+-------------------
+
 Minigames has its own in build regenerator. So if players break blocks
 or modify a Minigame in any way, it will be restored when the game ends.
 Without the use of regeneration areas or Restore Blocks (more advanced
@@ -23,14 +29,13 @@ Minigame will still have their changes. Once all the players have quit
 or finished, any other changes will be reverted too, such as restore
 blocks or things that happened within a regeneration area.
 
-Advanced Regeneration
----------------------
+### Advanced Regeneration
 
 If you require more complex regeneration, such as pistons that aren't
 directly interacted with by a player or TNT or Creeper explosions, there
 are more advanced ways to regenerate a Minigame.
 
-### Restore Blocks
+#### Restore Blocks
 
 Restore blocks are mainly used for Droppers, Hoppers and Dispensers
 since they are mostly controlled by redstone. TNT currently must also be
