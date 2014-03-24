@@ -11,8 +11,7 @@ Minigames 1.6
 
 ### Version 1.6.2
 
--   -   -   Fixes:\*\*
-
+-   **Fixes:**
     -   Fixed not being able to set blue start points with Minigame
         tool.
     -   Fixed global loadouts not being equipped correctly.
@@ -32,8 +31,7 @@ Minigames 1.6
 
 <!-- -->
 
--   -   -   Changes:\*\*
-
+-   **Changes:**
     -   Regen/Degen areas can be removed by left clicking in those modes
         (as long as nothing is selected).
     -   Improved player inventory saving, no longer lags the server upon
@@ -66,8 +64,7 @@ Minigames 1.6
 
 <!-- -->
 
--   -   -   Additions:\*\*
-
+-   **Additions:**
     -   Added singleplayer max player limit setting (Next to max players
         in the menu or /mg set <Minigame> spmaxplayers <true/false>)
     -   Added tab completion to all commands.

@@ -4,7 +4,7 @@ This page shows a complete changelog of Minigames since it was released.
 
 === Version 1.6.2 ===
 
-* **Fixes:**
+* '''Fixes:'''
 ** Fixed not being able to set blue start points with Minigame tool.
 ** Fixed global loadouts not being equipped correctly.
 ** Fixed not being able to deselect start points with the Minigame tool.
@@ -16,7 +16,7 @@ This page shows a complete changelog of Minigames since it was released.
 ** Fixed Minigame Tool not being able to right click air blocks (Easier to set start points now).
 ** Fixed not being able to join a Minigame using a sign if its name was more than 16 characters in length.
 
-* **Changes:**
+* '''Changes:'''
 ** Regen/Degen areas can be removed by left clicking in those modes (as long as nothing is selected).
 ** Improved player inventory saving, no longer lags the server upon startup. (All inventories are saved to their own YAML file, yes, it also updates the old YAML file.)
 ** Improved stored checkpoint saving, no longer lags the server upon startup. (All old checkpoints stored are now saved to their own YAML file, yes, it also updates the old YAML file.)
@@ -30,7 +30,7 @@ This page shows a complete changelog of Minigames since it was released.
 ** Stopped preventing death on life enabled games and at the end of a game or on the last life of a player.
 ** Players are now invincible while in a Minigame lobby.
 
-* **Additions:**
+* '''Additions:'''
 ** Added singleplayer max player limit setting (Next to max players in the menu or /mg set <Minigame> spmaxplayers <true/false>)
 ** Added tab completion to all commands.
 ** Added join disabled Minigame permission. Allows you to test a game before making it public.
