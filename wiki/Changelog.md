@@ -9,6 +9,14 @@ This page shows a complete changelog of Minigames since it was released.
 Minigames 1.6
 -------------
 
+### Version 1.6.3
+
+-   **Fixes:**
+    -   Fixed rewards not being given on non SQL enabled servers.
+    -   Fixed incorrect message late joining a Minigame when it's full.
+    -   Fixed Minigame tool selecting floor degenerator positions 1
+        block too low.
+
 ### Version 1.6.2
 
 -   **Fixes:**
