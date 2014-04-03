@@ -43,9 +43,9 @@ each Minigame individually, so they are all completely customisable.
 <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Version History
 
-**Current Version:** [1.6.2](/wiki/Changelog "wikilink")
+**Current Version:** [1.6.3](/wiki/Changelog "wikilink")
 
-**Development Version:** [1.6.2
+**Development Version:** [1.6.3
 (Release)](http://jenkins.addstar.com.au/job/Minigames/)
 
 **NOTICE:** Development versions are not approved by the BukkitDev team
