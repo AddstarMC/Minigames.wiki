@@ -2,6 +2,23 @@ This page shows a complete changelog of Minigames since it was released.
 
 == Minigames 1.6 ==
 
+=== Version 1.6.4 ===
+
+* '''Changes:'''
+** Added support for Minecraft's new Player UUIDs, this requires a major edit to all Minigame files (done automatically) once the server is started. PLEASE! BACKUP YOUR FILES BEFORE DOING THIS!
+** SQL will also be updated, so make sure you back that up as well.
+
+* '''Fixes:'''
+** Fixed quit bug not ending a Minigame correctly.
+** Fixed issue with the "Minigame starts in" message not being displayed in the correct spot if start time is changed by the Minigame.
+** Fixed "/mg quit ALL" not working on team games correctly.
+** Fixed CTF flags not resetting correctly once the game was over.
+** Fixed win saving in SQL (sorry, a lot of stats would have been wrong :/)
+** Fixed Scoreboard signs causing an error. You can now use them again!
+
+* '''Additions:'''
+** Added some stuff for a future API implementation.
+
 === Version 1.6.3 ===
 
 * '''Fixes:'''
