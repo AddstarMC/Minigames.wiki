@@ -36,9 +36,9 @@ These Minigames can be created in any style the player wishes, for example, park
   <div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 
 === Version History ===
-'''Current Version:''' [[Changelog|1.6.3]]
+'''Current Version:''' [[Changelog|1.6.4]]
 
-'''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.6.4-b83]
+'''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.6.4 (Current Release)]
 
 '''NOTICE:''' Development versions are not approved by the BukkitDev team and may break or cause issues with your Minigames. Use at your own risk!
   </div>
