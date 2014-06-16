@@ -12,7 +12,7 @@ through.
 | Permission                      | Description                                                                                                | Default Access |
 |---------------------------------|------------------------------------------------------------------------------------------------------------|----------------|
 | minigame.\*                     | Gives access to all Minigame Commands                                                                      | N/A            |
-| minigame.minigame               | Allows a player to use the base command, “/minigame”. This is required before all other commands are used. | All            |
+| minigame.minigame               | Allows a player to use the base command, “/minigame”. This is required before all other commands are used. | All Players    |
 | minigame.quit.other             | Gives access to force another player to quit a minigame                                                    | OP             |
 | minigame.end.other              | Allows player to end another players minigame, collecting the reward                                       | OP             |
 | minigame.set.\*                 | Gives access to all the Minigame Set commands                                                              | N/A            |
