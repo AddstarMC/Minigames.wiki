@@ -9,6 +9,10 @@ Most of the permissions you will need are on the commands page. However there ar
 | Gives access to all Minigame Commands
 | N/A
 |-
+| minigame.minigame
+| Allows a player to use the base command, "/minigame". This is required before all other commands are used.
+| All
+|-
 | minigame.quit.other
 | Gives access to force another player to quit a minigame
 | OP
