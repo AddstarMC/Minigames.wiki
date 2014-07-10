@@ -393,7 +393,7 @@ Permissions as follows:
 | N/A
 |-
 | '''timer'''
-| /minigame set <Minigame> timer <Number>[m|h]
+| /minigame set <Minigame> timer <Number>[m<nowiki>|</nowiki>h]
 | Sets the maximum time length (in seconds) for a Minigame. Adding 'm' or 'h' to the end of the time will use minutes or hours instead. For Teams and Free for All, the highest score at the end of this time wins.
 | minigame.set.timer
 | N/A
