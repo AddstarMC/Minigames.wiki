@@ -41,8 +41,9 @@ Firstly, you'll need to create the Minigame. Type:
 
 This will create a SinglePlayer Minigame with the spawn point where you
 are standing (don't worry, you can change both of these things later).
-Optionally, you can put the game type at the end of the above command to
-set the Minigames type directly to what you want.
+Optionally, you can put the [ game type](/wiki/Minigame_Types "wikilink") at
+the end of the above command to set the Minigames type directly to what
+you want.
 
 */minigame create <YourMinigameName> \[MinigameType\]*
 
