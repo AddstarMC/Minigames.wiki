@@ -20,6 +20,8 @@ The most common Minigame using this type is Parkour, but there are many combinat
 
 Once this game type is won, all restore blocks and player changes made within the Minigame will be restored back to the way the Minigame was before it started.
 
+You can set this game type ingame by typing: /minigame set <Minigame> type FREE_FOR_ALL
+
 == Teams ==
 
 '''Teams''' is another type thats available. It was recently updated to use Minecraft's built in score boards and teams, allowing for server update without the loss of this game type.

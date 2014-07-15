@@ -48,6 +48,9 @@ Once this game type is won, all restore blocks and player changes made
 within the Minigame will be restored back to the way the Minigame was
 before it started.
 
+You can set this game type ingame by typing: /minigame set <Minigame>
+type FREE\_FOR\_ALL
+
 Teams
 -----
 
