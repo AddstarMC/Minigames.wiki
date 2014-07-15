@@ -85,3 +85,6 @@ secondary rewards is useless, as it will not check there. In previous
 versions, treasure hunt used the default loadout to create the random
 treasure. In this case, there was no item rarity or groups so many items
 had to be added to be considered common.
+
+You can set this game type ingame by typing: /minigame set <Minigame>
+type TREASURE\_HUNT
