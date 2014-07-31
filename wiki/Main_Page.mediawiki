@@ -26,7 +26,7 @@ These Minigames can be created in any style the player wishes, for example, park
 === Tutorials ===
 {| class="wikitable" style="width:90%"
 |-
-| [[Introduction_to_Creating Minigames]] 
+| [[Introduction to Creating Minigames]] 
 | [[Infection Tutorial]]
 |-
 | [[Race Tutorial]]
