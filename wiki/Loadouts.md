@@ -46,6 +46,19 @@ can only be equipped by using a [Loadout
 Sign](/wiki/Minigame_Signs "wikilink"), currently there is no other way to
 select them.
 
+### Special Loadouts
+
+There are also team loadouts that are automatically assigned when the
+game starts. These loadouts are the loadouts for specific teams to
+replace the “default” loadout. They aren't automatically added in and
+you have to manually add them yourself. When you create them you must
+call them “red” and “blue”, all lower case letters and written exactly
+like that (no extra words or letters, and without the quotation marks).
+You require both of these for them to be assigned to the teams by
+default when the game starts. Currently there is no way to stop the red
+team from using a loadout sign to get a blue team loadout, so keep that
+in mind.
+
 Global Loadouts
 ---------------
 

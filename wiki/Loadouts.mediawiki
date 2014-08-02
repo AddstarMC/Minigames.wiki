@@ -13,6 +13,10 @@ Currently there are only three settings to modify a loadout. The first being per
 
 In addition to the default loadout, you can add other loadouts to a Minigame. These must all be named individually. An additional loadout can only be equipped by using a [[Minigame Signs|Loadout Sign]], currently there is no other way to select them.
 
+===Special Loadouts===
+
+There are also team loadouts that are automatically assigned when the game starts. These loadouts are the loadouts for specific teams to replace the "default" loadout. They aren't automatically added in and you have to manually add them yourself. When you create them you must call them "red" and "blue", all lower case letters and written exactly like that (no extra words or letters, and without the quotation marks). You require both of these for them to be assigned to the teams by default when the game starts. Currently there is no way to stop the red team from using a loadout sign to get a blue team loadout, so keep that in mind.
+
 ==Global Loadouts==
 
 Global Loadouts are not assigned to a specific Minigame, rather can be assigned to all Minigames (as long as a [[Minigame Signs|Loadout Sign]] can select them). To access the global loadouts, issue the following command:
