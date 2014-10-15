@@ -6,7 +6,7 @@ layout: wiki
 
 Welcome to the Minigames Wiki! The home of everything to do with
 Minigames. This wiki is still under construction, and is in need of
-expanding.
+expanding. Hi
 
 Minigames was created for players to play games within a server and win
 prizes for completion, also to let players play PvP games without the
