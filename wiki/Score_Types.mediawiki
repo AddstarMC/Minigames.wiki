@@ -29,3 +29,11 @@ When an infection game starts, 18% of the players that are currently playing tha
 For the survivors to win, you must either set a timer for that Minigame and set the default winner to blue (''/mg set <Minigame> defaultwinner blue''), or set a lives option so that if the infected die, they will be quit from the Minigame.
 
 Please note, infection is one of the hardest score types to balance for both teams. You must give both teams a strength and weakness and it is preferred that you don't use the default loadout, but instead use the team loadouts.
+
+== Juggernaut ==
+
+This score type can only be used in the Teams Minigame Type, you cannot create teams as it's technically a Free For All.
+
+When the game starts, one person at random is selected to be the Juggernaut and the rest of the players are scattered throughout the rest of the start locations set. Score points are gained when killing the Juggernaut, or when you kill anyone else as the Juggernaut.
+
+Loadouts must be named 'default' and 'juggernaut'.

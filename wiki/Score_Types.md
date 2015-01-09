@@ -77,3 +77,16 @@ Please note, infection is one of the hardest score types to balance for
 both teams. You must give both teams a strength and weakness and it is
 preferred that you don't use the default loadout, but instead use the
 team loadouts.
+
+Juggernaut
+----------
+
+This score type can only be used in the Teams Minigame Type, you cannot
+create teams as it's technically a Free For All.
+
+When the game starts, one person at random is selected to be the
+Juggernaut and the rest of the players are scattered throughout the rest
+of the start locations set. Score points are gained when killing the
+Juggernaut, or when you kill anyone else as the Juggernaut.
+
+Loadouts must be named 'default' and 'juggernaut'.
