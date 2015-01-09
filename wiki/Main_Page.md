@@ -21,7 +21,7 @@ games like CTF, races and more. You are given a lot of options to add to
 each Minigame individually, so they are all completely customisable.
 
 <div style="width:100%;height:300px">
-<div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### The Basics
 
 |                                             |                                                           |                                       |
@@ -31,7 +31,7 @@ each Minigame individually, so they are all completely customisable.
 | [Menu System](/wiki/Menu_System "wikilink")       | [Minigame Regeneration](Minigame_Regeneration "wikilink") |
 
 </div>
-<div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Tutorials
 
 |                                                                                     |                                                             |
@@ -40,7 +40,7 @@ each Minigame individually, so they are all completely customisable.
 | [Race Tutorial](/wiki/Race_Tutorial "wikilink")                                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |
 
 </div>
-<div style="width:32%;height:50%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Version History
 
 **Current Version:** [1.6.4](/wiki/Changelog "wikilink")
