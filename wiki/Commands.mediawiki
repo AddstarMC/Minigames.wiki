@@ -590,4 +590,22 @@ dname
 | Sets the amount of time in seconds the Minigame Regenerator should wait before starting its regen. Useful for TNT explosions that could go off even after the games over. (Default: 0 seconds)
 | minigame.set.regendelay
 | N/A
+|-
+| '''region'''
+| /minigame set <Minigame> region select <1/2>
+
+/minigame set <Minigame> region create <name>
+
+/minigame set <Minigame> region delete <name>
+
+/minigame set <Minigame> region modify <name>
+| Sets the corners of the area that is being selected
+
+Creates a region using the selected area
+
+Deletes a region
+
+N/A
+| minigame.set.region
+| N/A
 |}
