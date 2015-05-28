@@ -43,7 +43,9 @@ each Minigame individually, so they are all completely customisable.
 <div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Version History
 
-**Current Version:** [1.6.4](/wiki/Changelog "wikilink")
+**Previous Version:** [1.6.4](/wiki/Changelog "wikilink")
+
+**Current Version:** 1.7.0
 
 **Development Version:**
 [1.7.0](http://jenkins.addstar.com.au/job/Minigames/)

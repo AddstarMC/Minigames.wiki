@@ -36,7 +36,9 @@ These Minigames can be created in any style the player wishes, for example, park
   <div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 
 === Version History ===
-'''Current Version:''' [[Changelog|1.6.4]]
+'''Previous Version:''' [[Changelog|1.6.4]]
+
+'''Current Version:''' 1.7.0
 
 '''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.7.0]
 
