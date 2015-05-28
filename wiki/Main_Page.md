@@ -20,6 +20,9 @@ example, parkour jump puzzles, mazes and treasure hunts. As well as PvP
 games like CTF, races and more. You are given a lot of options to add to
 each Minigame individually, so they are all completely customisable.
 
+Bukkit link:
+[dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)
+
 <div style="width:100%;height:300px">
 <div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### The Basics
