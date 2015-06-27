@@ -42,7 +42,7 @@ Bukkit link: [http://dev.bukkit.org/bukkit-plugins/minigames/ dev.bukkit.org/buk
 === Version History ===
 '''Previous Version:''' [[Changelog|1.6.4]]
 
-'''Current Version:''' 1.7.0
+'''Current Version:''' [[Changelog|1.7.0]]
 
 '''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.7.0]
 

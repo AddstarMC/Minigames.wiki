@@ -49,7 +49,7 @@ Bukkit link:
 
 **Previous Version:** [1.6.4](/wiki/Changelog "wikilink")
 
-**Current Version:** 1.7.0
+**Current Version:** [1.7.0](/wiki/Changelog "wikilink")
 
 **Development Version:**
 [1.7.0](http://jenkins.addstar.com.au/job/Minigames/)
