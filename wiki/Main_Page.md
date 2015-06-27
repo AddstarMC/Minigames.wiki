@@ -47,7 +47,7 @@ Bukkit link:
 <div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Version History
 
-**Previous Version:** [1.6.4](/wiki/Changelog "wikilink")
+**Previous Version:** 1.6.4
 
 **Current Version:** [1.7.0](/wiki/Changelog "wikilink")
 
