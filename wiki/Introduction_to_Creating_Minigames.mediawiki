@@ -111,9 +111,9 @@ For full details on sign usage, visit the [[Minigame Signs]] page.
 
 Now that the basics are done, all thats left to do is customise it to the way you like. The easiest way to see what settings you have available is via the Minigame edit menu (''/minigame edit <YourMinigameName>''), there are lots of settings to change in there. Alternatively, if you wish to use commands and you're not sure what you can set in the current Minigame type you have, you can simply type:
 
-''/minigame info <MingiameName>''
+''/minigame edit <MingiameName>''
 
-This will list all options that are available, along with the current settings of these options. If you're not sure on how to set one of these settings you can type:
+This brings up the edit menu and shows all settings that can be applied for the game. Alternatively you can use the set command:
 
 ''/minigame set''
 

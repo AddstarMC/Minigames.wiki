@@ -186,11 +186,10 @@ available is via the Minigame edit menu (*/minigame edit
 Alternatively, if you wish to use commands and you're not sure what you
 can set in the current Minigame type you have, you can simply type:
 
-*/minigame info <MingiameName>*
+*/minigame edit <MingiameName>*
 
-This will list all options that are available, along with the current
-settings of these options. If you're not sure on how to set one of these
-settings you can type:
+This brings up the edit menu and shows all settings that can be applied
+for the game. Alternatively you can use the set command:
 
 */minigame set*
 
