@@ -65,7 +65,7 @@ Restore blocks are mainly used for Droppers, Hoppers and Dispensers since they a
 
 To create a restore block, stand on the block and type:
 
-''/minigame set <Minigame_Name> restoreblock add <Name>''
+<code>/minigame set <Minigame_Name> restoreblock add <Name></code>
 
 This will add a restore block to the Minigame using the name specified. This is not the name of the block you wish to add, this is just a reference name in the event you need to remove this restore block later. Alternatively you can look at the block you wish to add and add the parameter ''-l'' at the end of the above command to add the block you're looking at.
 
@@ -73,10 +73,10 @@ This will add a restore block to the Minigame using the name specified. This is 
 
 Sometimes things are hard to predict and are not directly interfered with by a player. For this there are also regeneration areas. These can be used for things like fire, lava and water spread, tree growth, leaf decay and more. To create a regeneration area, stand at the top most corner of an arena and type:
 
-''/minigame set <Minigame_Name> regenarea 1''
+<code>/minigame set <Minigame_Name> regenarea 1</code>
 
 Then stand at the furthermost bottom corner and type:
 
-''/minigame set <Minigame_Name> regenarea 2''
+<code>/minigame set <Minigame_Name> regenarea 2</code>
 
 You've now created a regeneration area around your Minigame.

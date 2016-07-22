@@ -134,7 +134,7 @@ control when a TNT block is about to be ignited.
 
 To create a restore block, stand on the block and type:
 
-*/minigame set <Minigame_Name> restoreblock add <Name>*
+`/minigame set `<Minigame_Name>` restoreblock add `<Name>
 
 This will add a restore block to the Minigame using the name specified.
 This is not the name of the block you wish to add, this is just a
@@ -151,10 +151,10 @@ be used for things like fire, lava and water spread, tree growth, leaf
 decay and more. To create a regeneration area, stand at the top most
 corner of an arena and type:
 
-*/minigame set <Minigame_Name> regenarea 1*
+`/minigame set `<Minigame_Name>` regenarea 1`
 
 Then stand at the furthermost bottom corner and type:
 
-*/minigame set <Minigame_Name> regenarea 2*
+`/minigame set `<Minigame_Name>` regenarea 2`
 
 You've now created a regeneration area around your Minigame.
