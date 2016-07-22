@@ -1,6 +1,6 @@
 All Minigame commands are listed on this page, including the set commands. More information is given executing the base command, for example:
 
-''/minigame globalloadout'' '''AND''' ''/minigame set <MinigameName> loadout''
+<code>/minigame globalloadout</code> and <code>/minigame set <MinigameName> loadout</code>
 
 Will list aliases and all the sub commands available. As of 1.6, the set commands are not needed. All Minigame changes can be accomplished via the Minigame edit menu or using the [[Minigame Tool]], letting you create Minigames a lot easier.
 
@@ -14,95 +14,95 @@ Will list aliases and all the sub commands available. As of 1.6, the set command
 ! Alias
 |-
 | '''create'''
-| /minigame create <Minigame> [type]
+| <code>/minigame create <Minigame> [type]</code>
 | Creates a Minigame using the specified name. Optionally, adding the type at the end will set the type of minigame straight up. (Type defaults to SINGLEPLAYER)
 | minigame.create
 | N/A
 |-
 | '''set'''
-| /minigame set <Minigame> <Parameters>...
+| <code>/minigame set <Minigame> <Parameters>...</code>
 | Modifies a Minigame using special parameters for each game type.
 | N/A
 | N/A
 |-
 | '''join'''
-| /minigame join <Minigame>
+| <code>/minigame join <Minigame></code>
 | Forces you to join a Minigame. Warning: This bypasses betting.
 | minigame.join
 | N/A
 |-
 | '''start'''
-| /minigame start <Minigame>
+| <code>/minigame start <Minigame></code>
 | Starts a Treasure Hunt Minigame. If the game isn't treasure hunt, it will force start a game begin countdown without waiting for players.
 | minigame.start
 | N/A
 |-
 | '''stop'''
-| /minigame stop <Minigame>
+| <code>/minigame stop <Minigame></code>
 | Stops a currently running Treasure Hunt Minigame.
 | minigame.stop
 | N/A
 |-
 | '''quit'''
-| /minigame quit [Player]
+| <code>/minigame quit [Player]</code>
 
-/minigame quit ALL [MinigameName]
+<code>/minigame quit ALL [MinigameName]</code>
 | Quits the player that issues the command or if a player name is inserted, the named player.
 | minigame.quit
 | q
 |-
 | '''revert'''
-| /minigame revert
+| <code>/minigame revert</code>
 | Reverts the player that issues the command to their last checkpoint or to the start position if none is set.
 | minigame.revert
 | r
 |-
 | '''hint'''
-| /minigame hint [Minigame Name]
+| <code>/minigame hint [Minigame Name]</code>
 | Hints a player to the whereabouts of a treasure hunt treasure. If more than one, the name of the Minigame must be entered. (Will be listed)
 | minigame.treasure.hint
 | N/A
 |-
 | '''info'''
-| /minigame info <Minigame> [Page]
+| <code>/minigame info <Minigame> [Page]</code>
 | Gets the information on a Minigame.
 | minigame.info
 | N/A
 |-
 | '''end'''
-| /minigame end [Player]
+| <code>/minigame end [Player]</code>
 
-/minigame end <TeamName> <Minigame>
+<code>/minigame end <TeamName> <Minigame></code>
 | Ends the game a player is currently playing. If the game is a team game, the whole team will win. This can also be used to end a specific team from a game, an example is shown in the usage section.
 | minigame.end
 | N/A
 |-
 | '''help'''
-| /minigame help
+| <code>/minigame help</code>
 | The general help command.
 | minigame.help
 | N/A
 |-
 | '''list'''
-| /minigame list
+| <code>/minigame list</code>
 | Lists all the Minigames.
 | minigame.list
 | N/A
 |-
 | '''toggletimer'''
-| /minigame toggletimer <Minigame>
+| <code>/minigame toggletimer <Minigame></code>
 | Toggles a multiplayer Minigames countdown timer to pause or continue.
 | minigame.toggletimer
 | N/A
 |-
 | '''delete'''
-| /minigame delete <Minigame>
+| <code>/minigame delete <Minigame></code>
 | Deletes a Minigame from existance. It will be gone forever! (A very long time)
 | minigame.delete
 | N/A
 |-
 | '''partymode'''
-| /minigame partymode <true/false>
+| <code>/minigame partymode <true/false></code>
 | Changes party mode state between on and off.
 | minigame.partymode
 | pm
@@ -110,11 +110,11 @@ Will list aliases and all the sub commands available. As of 1.6, the set command
 party
 |-
 | '''deniedcommand'''
-| /minigame deniedcommand add <Command>
+| <code>/minigame deniedcommand add <Command></code>
 
-/minigame deniedcommand remove <Command>
+<code>/minigame deniedcommand remove <Command></code>
 
-/minigame deniedcommand list
+<code>/minigame deniedcommand list</code>
 | Sets commands to be disabled when playing a Minigame. (eg: home or spawn)
 | minigame.deniedcommands
 | deniedcomd
@@ -122,7 +122,7 @@ party
 deniedcom
 |-
 | '''globalloadout'''
-| /minigame globalloadout
+| <code>/minigame globalloadout</code>
 | Opens the Loadout edit window for Global Loadouts. These loadouts may be used in any Minigame.
 | minigame.globalloadout
 | gloadout
@@ -130,15 +130,15 @@ deniedcom
 loadout
 |-
 | '''spectate'''
-| /minigame spectate <Minigame>
+| <code>/minigame spectate <Minigame></code>
 | Allows a player to force spectate a Minigame.
 | minigame.spectate
 | spec
 |-
 | '''player'''
-| /minigame player <PlayerName>
+| <code>/minigame player <PlayerName></code>
 
-/minigame player list
+<code>/minigame player list</code>
 | Tells you what Minigame a player is playing and other useful information or lists all players currently playing Minigames.
 | minigame.player
 | ply
@@ -146,78 +146,78 @@ loadout
 pl
 |-
 | '''score'''
-| /minigame score get <Player or Team> [Minigame]
+| <code>/minigame score get <Player or Team> [Minigame]</code>
 
-/minigame score set <Player or Team> <NewScore> [Minigame]
+<code>/minigame score set <Player or Team> <NewScore> [Minigame]</code>
 
-/minigame score add <Player or Team> [ExtraPoints] [Minigame]
+<code>/minigame score add <Player or Team> [ExtraPoints] [Minigame]</code>
 | Gets, sets or adds to a player's or team's score. The Minigame name is only required if not assigning the score to a player.
 | minigame.score
 | N/A
 |-
 | '''teleport'''
-| /minigame teleport <Player> <x> <y> <z>
+| <code>/minigame teleport <Player> <x> <y> <z></code>
 
-/minigame teleport <Player> Start [id] [team]
+<code>/minigame teleport <Player> Start [id] [team]</code>
 
-/minigame teleport <Player> Checkpoint
+<code>/minigame teleport <Player> Checkpoint</code>
 
-/minigame teleport <Player> <Player>
+<code>/minigame teleport <Player> <Player></code>
 | Teleports a defined player to specific coordinates, another player or a specific Minigame point. Supports the use of ~ in coordinates to teleport them relative to where they are standing. 
  Eg: "~ ~5 ~" will teleport a player 5 blocks above their current position.
 | minigame.teleport
 | tp
 |-
 | '''edit'''
-| /minigame edit <Minigame>
+| <code>/minigame edit <Minigame></code>
 | Lets you edit a Minigame using a neat menu. Clicking on the menu items will allow you to change the settings of the Minigame.
 | minigame.edit
 | N/A
 |-
 | '''tool'''
-| /minigame tool minigame <Minigame>
+| <code>/minigame tool minigame <Minigame></code>
 
-/minigame tool start [team]
+<code>/minigame tool start [team]</code>
 
-/minigame tool quit
+<code>/minigame tool quit</code>
 
-/minigame tool end
+<code>/minigame tool end</code>
 
-/minigame tool lobby
+<code>/minigame tool lobby</code>
 
-/minigame tool degenarea
+<code>/minigame tool degenarea</code>
 
-/minigame tool restoreblock
+<code>/minigame tool restoreblock</code>
 
-/minigame tool regenarea
+<code>/minigame tool regenarea</code>
 
-/minigame tool select
+<code>/minigame tool select</code>
 
-/minigame tool deselect
+<code>/minigame tool deselect</code>
 | Spawns the Minigame tool for use in setting locations in a Minigame.
 | minigame.tool
 | N/A
 |-
 | '''scoreboard'''
-| /minigame scoreboard <Minigame> <Result Type> <asc/desc> [limit] [-p <PlayerName>]
+| <code>/minigame scoreboard <Minigame> <Result Type> <asc/desc> [limit] [-p <PlayerName>]</code>
 | Displays a scoreboard of the desired Minigame, SQL must be enabled!
 | minigame.scoreboard
 | N/A
 |-
 | '''enableall'''
-| /minigame enableall [ExcludedMinigame]...
+| <code>/minigame enableall [ExcludedMinigame]...</code>
 | Enables all Minigames, unless it's added to exclude list.
 | minigame.enableall
 | enall
 |-
 | '''disableall'''
-| /minigame disableall [ExcludedMinigame]...
+| <code>/minigame disableall [ExcludedMinigame]...</code>
 | Disables all Minigames, unless it's added to the exclude list.
 | minigame.disableall
 | disall
 |-
 | '''save'''
-| /minigame save <Minigame>
+| <code>/minigame save <Minigame></code>
 | Saves a Minigame to disk.
 | minigame.save
 | s
@@ -233,48 +233,48 @@ pl
 ! Alias
 |-
 | '''start'''
-| /minigame set <Minigame> start [player number]
+| <code>/minigame set <Minigame> start [player number]</code>
 
-/minigame set <Minigame> start <team colour> [player number]
+<code>/minigame set <Minigame> start <team colour> [player number]</code>
 
-/minigame set <Minigame> start clear [team colour]
+<code>/minigame set <Minigame> start clear [team colour]</code>
 | Sets the start point for the Minigame. Adding a player number sets that specific players start point.
 | minigame.set.start
 | N/A
 |-
 | '''end'''
-| /minigame set <Minigame> end
+| <code>/minigame set <Minigame> end</code>
 | Sets the ending position for a player when they win a Minigame.
 | minigame.set.end
 | N/A
 |-
 | '''quit'''
-| /minigame set <Minigame> quit
+| <code>/minigame set <Minigame> quit</code>
 | Sets the quitting position of a Minigame to where you are standing.
 | minigame.set.quit
 | N/A
 |-
 | '''lobby'''
-| /minigame set <Minigame> lobby
+| <code>/minigame set <Minigame> lobby</code>
 
-/minigame set <Minigame> lobby <canMove/canInteract/teleport> <playerWait/startWait> <true/false>
+<code>/minigame set <Minigame> lobby <canMove/canInteract/teleport> <playerWait/startWait> <true/false></code>
 | Sets the lobby position of a Minigame to where you are standing. You can also modify lobby settings using this command.
 | minigame.set.lobby
 | N/A
 |-
 | '''reward'''
-| /minigame set <Minigame> reward <Item Name> [Quantity] [Rarity]
+| <code>/minigame set <Minigame> reward <Item Name> [Quantity] [Rarity]</code>
 
-/minigame set <Minigame> reward $<Money Amount> [Rarity]
+<code>/minigame set <Minigame> reward $<Money Amount> [Rarity]</code>
 | Sets the players reward for completing the Minigame for the first time. This can be one item or a randomly selected item added to the rewards, depending on its defined rarity. 
 Possible rarities are: very_common, common, normal, rare and very_rare
 | minigame.set.reward
 | N/A
 |-
 | '''reward2'''
-| /minigame set <Minigame> reward2 <Item Name> [Quantity] [Rarity]
+| <code>/minigame set <Minigame> reward2 <Item Name> [Quantity] [Rarity]</code>
 
-/minigame set <Minigame> reward2 $<Money Amount> [Rarity]
+<code>/minigame set <Minigame> reward2 $<Money Amount> [Rarity]</code>
 | Sets the players secondary reward for completing the Minigame after the first time.This can be one item or a randomly selected item added to the rewards, depending on its defined rarity. 
 Possible rarities are: very_common, common, normal, rare and very_rare
 | minigame.set.reward2
@@ -283,13 +283,13 @@ Possible rarities are: very_common, common, normal, rare and very_rare
 sreward
 |-
 | '''type'''
-| /minigame set <Minigame> type <Type>
+| <code>/minigame set <Minigame> type <Type></code>
 | Sets a Minigames game type. All types can be seen in the parameter section. (also can be used as an alias of preset).
 | minigame.set.type
 | N/A
 |-
 | '''floordegenerator'''
-| /minigame set <Minigame> floordegenerator <Parameters...>
+| <code>/minigame set <Minigame> floordegenerator <Parameters...></code>
 | Sets the two corners of a floor to degenerate or clears both of them (if set).
 The types of degeneration are: "inward"(default), "circle" and "random [%chance]"(Default chance: 15).
 Optionally, a degeneration time can be set, this defaults to the value set in the main config.
@@ -299,73 +299,73 @@ Optionally, a degeneration time can be set, this defaults to the value set in th
 floordegen
 |-
 | '''maxplayers'''
-| /minigame set <Minigame> maxplayers <Number>
+| <code>/minigame set <Minigame> maxplayers <Number></code>
 | Sets the maximum players allowed to play a multiplayer Minigame. (Default: 4)
 | minigame.set.maxplayers
 | N/A
 |-
 | '''minplayers'''
-| /minigame set <Minigame> minplayers <Number>
+| <code>/minigame set <Minigame> minplayers <Number></code>
 | Sets the minimum players for a multiplayer Minigame. (Default: 2)
 | minigame.set.minplayers
 | N/A
 |-
 | '''loadout'''
-| /minigame set <Minigame> loadout
+| <code>/minigame set <Minigame> loadout</code>
 | Opens the Loadout edit window for the desired Minigames Loadouts.
 | minigame.set.loadout
 | N/A
 |-
 | '''enabled'''
-| /minigame set <Minigame> enabled <true/false>
+| <code>/minigame set <Minigame> enabled <true/false></code>
 | Sets whether the Minigame is enabled or not. (Default: disabled)
 | minigame.set.enabled
 | N/A
 |-
 | '''maxradius'''
-| /minigame set <Minigame> maxradius <Number>
+| <code>/minigame set <Minigame> maxradius <Number></code>
 | Sets the maximum spawn radius for a treasure hunt Minigame in metres. (Default: 1000)
 | minigame.set.maxradius
 | N/A
 |-
 | '''mintreasure'''
-| /minigame set <Minigame> mintreasure <Number>
+| <code>/minigame set <Minigame> mintreasure <Number></code>
 | Sets the minimum number of items to spawn in a treasure hunt chest.
 | minigame.set.mintreasure
 | N/A
 |-
 | '''maxtreasure'''
-| /minigame set <Minigame> maxtreasure <Number>
+| <code>/minigame set <Minigame> maxtreasure <Number></code>
 | Sets the maximum number of items to spawn in a treasure hunt chest.
 | minigame.set.maxtreasure
 | N/A
 |-
 | '''flag'''
-| /minigame set <Minigame> flag add <Name>
+| <code>/minigame set <Minigame> flag add <Name></code>
 
-/minigame set <Minigame> flag remove <Name>
+<code>/minigame set <Minigame> flag remove <Name></code>
 
-/minigame set <Minigame> flag clear
+<code>/minigame set <Minigame> flag clear</code>
 
-/minigame set <Minigame> flag list
+<code>/minigame set <Minigame> flag list</code>
 | Sets capture flags for SP and Race Minigames. These can be captured with [Flag] Signs.
 | minigame.set.flag
 | N/A
 |-
 | '''location'''
-| /minigame set <Minigame> location <Location Name Here>
+| <code>/minigame set <Minigame> location <Location Name Here></code>
 | Sets the location name for a treasure hunt Minigame.
 | minigame.set.location
 | N/A
 |-
 | '''restoreblock'''
-| /minigame set <Minigame> restoreblock add <Name>
+| <code>/minigame set <Minigame> restoreblock add <Name></code>
 
-/minigame set <Minigame> restoreblock remove <Name>
+<code>/minigame set <Minigame> restoreblock remove <Name></code>
 
-/minigame set <Minigame> restoreblock list
+<code>/minigame set <Minigame> restoreblock list</code>
 
-/minigame set <Minigame> restoreblock clear
+<code>/minigame set <Minigame> restoreblock clear</code>
 | Adds, removes, lists or clears all restore blocks in a Minigame. Note: Only needed for blocks a player won't interact with (ie: Dispensers). You must be standing on the block to assign it.
 | minigame.set.restoreblock
 | resblock
@@ -373,7 +373,7 @@ floordegen
 rblock
 |-
 | '''usepermissions'''
-| /minigame set <Minigame> usepermissions <true/false>
+| <code>/minigame set <Minigame> usepermissions <true/false></code>
 | Sets whether a player needs a specific permission to join a Minigame. 
 Permissions as follows: 
 "minigame.join.<minigame>" - must be all lower case
@@ -381,65 +381,65 @@ Permissions as follows:
 | useperms
 |-
 | '''minscore'''
-| /minigame set <Minigame> minscore <Number>
+| <code>/minigame set <Minigame> minscore <Number></code>
 | Sets the minimum score amount for deathmatch and team deathmatch minigames. (Default: 5)
 | minigame.set.minscore
 | N/A
 |-
 | '''maxscore'''
-| /minigame set <Minigame> maxscore <Number>
+| <code>/minigame set <Minigame> maxscore <Number></code>
 | Sets the maximum score for a deathmatch or team deathmatch Minigame. (Default: 10)
 | minigame.set.maxscore
 | N/A
 |-
 | '''timer'''
-| /minigame set <Minigame> timer <Number>[m<nowiki>|</nowiki>h]
+| <code>/minigame set <Minigame> timer <Number>[m<nowiki>|</nowiki>h]</code>
 | Sets the maximum time length (in seconds) for a Minigame. Adding 'm' or 'h' to the end of the time will use minutes or hours instead. For Teams and Free for All, the highest score at the end of this time wins.
 | minigame.set.timer
 | N/A
 |-
 | '''itemdrop'''
-| /minigame set <Minigame> itemdrop player <true/false>
+| <code>/minigame set <Minigame> itemdrop player <true/false></code>
 
-/minigame set <Minigame> itemdrop death <true/false>
+<code>/minigame set <Minigame> itemdrop death <true/false></code>
 | Sets whether players can drop items on the ground either after they die or by dropping it themselves. (Both disabled by default)
 | minigame.set.itemdrop
 | N/A
 |-
 | '''itempickup'''
-| /minigame set <Minigame> itempickup <true/false>
+| <code>/minigame set <Minigame> itempickup <true/false></code>
 | Changes whether a player can pickup items when in a Minigame. (Enabled by default)
 | minigame.set.itempickup
 | N/A
 |-
 | '''blockbreak'''
-| /minigame set <Minigame> blockbreak <true/false>
+| <code>/minigame set <Minigame> blockbreak <true/false></code>
 | Sets whether players can break blocks in Minigames. These will be reverted when the Minigame ends. (Default: false)
 | minigame.set.blockbreak
 | bbreak
 |-
 | '''blockplace'''
-| /minigame set <Minigame> blockplace <true/false>
+| <code>/minigame set <Minigame> blockplace <true/false></code>
 | Sets whether players can place blocks in Minigames. These will be reverted when the Minigame ends. (Default: false)
 | minigame.set.blockplace
 | bplace
 |-
 | '''gamemode'''
-| /minigame set <Minigame> gamemode <Parameter>
+| <code>/minigame set <Minigame> gamemode <Parameter></code>
 | Sets the players gamemode when they join a Minigame. (Default: adventure)
 | minigame.set.gamemode
 | gm
 |-
 | '''blockwhitelist'''
-| /minigame set <Minigame> blockwhitelist <true/false>
+| <code>/minigame set <Minigame> blockwhitelist <true/false></code>
 
-/minigame set <Minigame> blockwhitelist add <Block type>
+<code>/minigame set <Minigame> blockwhitelist add <Block type></code>
 
-/minigame set <Minigame> blockwhitelist remove <Block type>
+<code>/minigame set <Minigame> blockwhitelist remove <Block type></code>
 
-/minigame set <Minigame> blockwhitelist list
+<code>/minigame set <Minigame> blockwhitelist list</code>
 
-/minigame set <Minigame> blockwhitelist clear
+<code>/minigame set <Minigame> blockwhitelist clear</code>
 | Adds, removes and changes whitelist mode on or off (off by default). When off, it is in blacklist mode, meaning the blocks in the list are the only blocks that list can't be placed or destroyed
 | minigame.set.blockwhitelist
 | bwl
@@ -447,27 +447,27 @@ Permissions as follows:
 blockwl
 |-
 | '''blocksdrop'''
-| /minigame set <Minigame> blocksdrop <true/false>
+| <code>/minigame set <Minigame> blocksdrop <true/false></code>
 | Sets whether blocks drop item when broken within a Minigame. (Default: true)
 | minigame.set.blocksdrop
 | N/A
 |-
 | '''scoretype'''
-| /minigame set <Minigame> scoretype <Parameter>
+| <code>/minigame set <Minigame> scoretype <Parameter></code>
 | Sets the scoring type for a multiplayer Minigame.
 | minigame.set.scoretype
 | N/A
 |-
 | '''paintball'''
-| /minigame set <Minigame> paintball <true/false>
+| <code>/minigame set <Minigame> paintball <true/false></code>
 
-/minigame set <Minigame> paintball damage <Number>
+<code>/minigame set <Minigame> paintball damage <Number></code>
 | Sets a Minigame to be in paintball mode. This lets snowballs damage players. (Default: false, default damage: 2)
 | minigame.set.paintball
 | N/A
 |-
 | '''storecheckpoints'''
-| /minigame set <Minigame> storecheckpoints <true/false>
+| <code>/minigame set <Minigame> storecheckpoints <true/false></code>
 | When enabled, if a player quits from a single player Minigame, their checkpoint will be stored so they can join atthat position later.
 | minigame.set.storecheckpoints
 | storecp
@@ -475,42 +475,42 @@ blockwl
 spc
 |-
 | '''maxheight'''
-| /minigame set <Minigame> maxheight <Number>
+| <code>/minigame set <Minigame> maxheight <Number></code>
 | Sets the maximum Y height from the start location for a treasure chest to pick its random, however, if there are blocks in the way, it can still move above this height. (Default: 20)
 | minigame.set.maxheight
 | N/A
 |-
 | '''preset'''
-| /minigame set <Minigame> preset <Preset>
+| <code>/minigame set <Minigame> preset <Preset></code>
 
-/minigame set <Minigame> preset <Preset> info
+<code>/minigame set <Minigame> preset <Preset> info</code>
 | Automatically sets up a Minigame using a preset provided. Note: This will not set up any positions for you, you still have to do them yourself.
 | minigame.set.preset
 | N/A
 |-
 | '''latejoin'''
-| /minigame set <Minigame> latejoin <true/false>
+| <code>/minigame set <Minigame> latejoin <true/false></code>
 | Enables a player to join after the game has already started. This can only be used in Multiplayer Minigames.
 Warning: Do not use this in an LMS Minigame, for obvious reasons.
 | minigame.set.latejoin
 | N/A
 |-
 | '''unlimitedammo'''
-| /minigame set <Minigame> unlimitedammo <true/false>
+| <code>/minigame set <Minigame> unlimitedammo <true/false></code>
 | Allows unlimited snowballs or eggs to be thrown.
 | minigame.set.unlimitedammo
 | infammo
 |-
 | '''spectatefly'''
-| /minigame set <Minigame> spectatefly <true/false>
+| <code>/minigame set <Minigame> spectatefly <true/false></code>
 | Enables or disabled spectator fly mode for a Minigame. (Default: false)
 | minigame.set.spectatefly
 | specfly
 |-
 | '''randomizechests'''
-| /minigame set <Minigame> randomizechests <true/false>
+| <code>/minigame set <Minigame> randomizechests <true/false></code>
 
-/minigame set <Minigame> randomizechests <minValue> <maxValue>
+<code>/minigame set <Minigame> randomizechests <minValue> <maxValue></code>
 | All chests in a Minigame will have their items randomized as soon as a Minigame player opens one.
 Items will only be randomized once and will be reverted to their default state after the game ends. A new game will result in different items again. The number of items that are set in the chests are defined in this command.
 (Defaults: false, min: 5, max: 10)
@@ -522,37 +522,37 @@ randomchests
 rchests
 |-
 | '''regenarea'''
-| /minigame set <Minigame> regenarea <parameters>
+| <code>/minigame set <Minigame> regenarea <parameters></code>
 | Sets the regeneration area for a Minigame. This only needs to be used for Minigames that have things like leaf decay, fire, tnt etc. If the Minigame has anything that the player doesn't directly interract with that breaks, this should be used.
 | minigame.set.regenarea
 | N/A
 |-
 | '''lives'''
-| /minigame set <Minigame> lives <number>
+| <code>/minigame set <Minigame> lives <number></code>
 | Sets the amount of lives a player has in the Minigame. If they run out, they are booted from the game. 0 means unlimited.
 | minigame.set.lives
 | N/A
 |-
 | '''defaultwinner'''
-| /minigame set <Minigame> defaultwinner <Parameter>
+| <code>/minigame set <Minigame> defaultwinner <Parameter></code>
 | Sets which team will win when the timer expires and neither team has won. (Useful for attack/defend modes of CTF) (Default: none).
 | minigame.set.defaultwinner
 | defwin
 |-
 | '''allowenderpearls'''
-| /minigame set <Minigame> allowenderpearls <true / false>
+| <code>/minigame set <Minigame> allowenderpearls <true / false></code>
 | Sets whether players can use enderpearls in a Minigame.
 | minigame.set.allowenderpearls
 | N/A
 |-
 | '''starttime'''
-| /minigame set <Minigame> starttime <Time>
+| <code>/minigame set <Minigame> starttime &lt;Time&gt; </code>
 | Overrides the default game start timer in the lobby after waiting for players time has expired or maximum players are reached. If time is 0 then the default time is used. (Default: 0)
 | minigame.set.starttime
 | N/A
 |-
 | '''multiplayercheckpoints'''
-| /minigame set <Minigame> multiplayercheckpoints <true/false>
+| <code>/minigame set <Minigame> multiplayercheckpoints <true/false></code>
 | Allows a Minigame to enable Checkpoint usage for multiplayer games (such as Free for All and Teams).
 | minigame.set.multiplayercheckpoints
 | mpcheckpoints
@@ -560,25 +560,25 @@ rchests
 mpcp
 |-
 | '''objective'''
-| /minigame set <Minigame> objective <Objective Here>
+| <code>/minigame set <Minigame> objective <Objective Here></code>
 | Sets the objective description for the player to see when they join a Minigame. Typing "null" will remove the objective.
 | minigame.set.objective
 | obj
 |-
 | '''gametypename'''
-| /minigame set <Minigame> gametypename <Name>
+| <code>/minigame set <Minigame> gametypename <Name></code>
 | Sets the name of the game type that displays when a player joins (Replacing "Singleplayer" and "Free For All"). Typing "null" will remove the name.
 | minigame.set.gametypename
 | N/A
 |-
 | '''spmaxplayers'''
-| /minigame set <Minigame> spmaxplayers <true/false>
+| <code>/minigame set <Minigame> spmaxplayers <true/false></code>
 | Sets whether a singleplayer game should have max players or not. (Default: false)
 | minigame.set.spmaxplayers
 | N/A
 |-
 | '''displayname'''
-| /minigame set <Minigame> displayname <Some Displayname Here>
+| <code>/minigame set <Minigame> displayname <Some Displayname Here></code>
 | Sets the visible name for the Mingiame, unlike the actual name, this can include spaces and special characters. (setting it to "null" will remove the display name.)
 | minigame.set.displayname
 | dispname
@@ -586,19 +586,19 @@ mpcp
 dname
 |-
 | '''regendelay'''
-| /minigame set <Minigame> regendelay <TimeInSeconds>
+| <code>/minigame set <Minigame> regendelay <TimeInSeconds></code>
 | Sets the amount of time in seconds the Minigame Regenerator should wait before starting its regen. Useful for TNT explosions that could go off even after the games over. (Default: 0 seconds)
 | minigame.set.regendelay
 | N/A
 |-
 | '''region'''
-| /minigame set <Minigame> region select <1/2>
+| <code>/minigame set <Minigame> region select <1/2></code>
 
-/minigame set <Minigame> region create <name>
+<code>/minigame set <Minigame> region create <name></code>
 
-/minigame set <Minigame> region delete <name>
+<code>/minigame set <Minigame> region delete <name></code>
 
-/minigame set <Minigame> region modify <name>
+<code>/minigame set <Minigame> region modify <name></code>
 | Sets the corners of the area that is being selected
 
 Creates a region using the selected area
