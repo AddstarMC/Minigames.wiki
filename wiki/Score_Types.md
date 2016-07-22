@@ -11,7 +11,7 @@ their own built in score type (or game play time).
 
 To set a score type:
 
-*/minigame set \[MinigameName\] scoretype \[Name\]*
+    /minigame set [MinigameName] scoretype [Name]
 
 Or it can be set using the Edit Menu.
 
