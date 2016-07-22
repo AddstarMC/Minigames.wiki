@@ -37,14 +37,14 @@ tutorial or make any Minigame.
 
 Firstly, you'll need to create the Minigame. Type:
 
-*/minigame create <YourMinigameName>*
+`/minigame create `<YourMinigameName>
 
 This will create a SinglePlayer Minigame with the spawn point where you
 are standing (don't worry, you can change both of these things later).
 Optionally, you can put the game type at the end of the above command to
 set the Minigames type directly to what you want.
 
-*/minigame create <YourMinigameName> \[MinigameType\]*
+`/minigame create `<YourMinigameName>` [MinigameType]`
 
 Step 3: 위치 설정
 -----------------
@@ -62,12 +62,12 @@ command or sign. Players will also be teleported here if they lose in a
 Multiplayer Minigame or run out of lives (if enabled). If you don't
 already have the Minigame Tool, simply execute:
 
-*/minigame tool*
+`/minigame tool`
 
 and you will be given a new tool. Set its Minigame by executing this
 command:
 
-*/minigame tool minigame <YourMinigameName>*
+`/minigame tool minigame `<YourMinigameName>
 
 and now **sneak+right click** to open the menu. Select the quit position
 option then close the menu. Now stand where you want the quit position
@@ -75,7 +75,7 @@ to be and **right click**.
 
 Alternatively, you can execute this command:
 
-*/minigame set <MinigameName> quit*
+`/minigame set `<MinigameName>` quit`
 
 This sets the quit position in the direction you are facing as well. You
 can only set one of these positions currently.
@@ -91,7 +91,7 @@ click**.
 Alternatively, stand where you want it to be and use the following
 command:
 
-*/minigame set <MinigameName> end*
+`/minigame set `<MinigameName>` end`
 
 This also follows the orientation you are standing at. You can only set
 one of these positions currently.
@@ -113,17 +113,16 @@ points.
 
 Alternatively you can type:
 
-*/minigame set <MinigameName> start*
+`/minigame set `<MinigameName>` start`
 
 If you would like to add more starting positions, for example one for
 each player in a Multiplayer game, type:
 
-*/minigame set <MinigameName> start <PlayerNumber>*
+`/minigame set `<MinigameName>` start `<PlayerNumber>
 
 If you want to set a red or blue team specific spawn point, type:
 
-*/minigame set <MinigameName> start <red OR r OR blue OR b>
-<PlayerNumber>*
+`/minigame set `<MinigameName>` start `<red OR r OR blue OR b>` `<PlayerNumber>
 
 If Team start positions are set, regular start positions are ignored
 (only in Team Deathmatch).
@@ -137,7 +136,7 @@ you want it to be.
 
 Alternatively, type:
 
-*/minigame set <MinigameName> lobby*
+`/minigame set `<MinigameName>` lobby`
 
 Only one lobby can be set at the present time.
 
@@ -157,16 +156,16 @@ need to use are:
 
 All Minigame signs follow a very basic layout:
 
-\[Minigame\]  
-<Sign Function>  
-\[Parameter\]  
-\[Parameter\]
+    [Minigame]
+    <Sign Function>
+    [Parameter]
+    [Parameter]
 
 For example, a join sign would be laid out like so:
 
-\[Minigame\]  
-Join  
-MyMinigame
+    [Minigame]
+    Join
+    MyMinigame
 
 The fourth line is left empty as it is not needed. Optionally you can
 just type \[mgm\] on the first line and it will automatically change to
@@ -180,25 +179,26 @@ Step 5: 설정
 
 Now that the basics are done, all thats left to do is customise it to
 the way you like. The easiest way to see what settings you have
-available is via the Minigame edit menu (*/minigame edit
-<YourMinigameName>*), there are lots of settings to change in there.
-Alternatively, if you wish to use commands and you're not sure what you
-can set in the current Minigame type you have, you can simply type:
+available is via the Minigame edit menu
+(`/minigame edit `<YourMinigameName>), there are lots of settings to
+change in there. Alternatively, if you wish to use commands and you're
+not sure what you can set in the current Minigame type you have, you can
+simply type:
 
-*/minigame info <MingiameName>*
+`/minigame info `<MingiameName>
 
 This will list all options that are available, along with the current
 settings of these options. If you're not sure on how to set one of these
 settings you can type:
 
-*/minigame set*
+`/minigame set`
 
 And it will show you a list of all the possible set commands. If you
 want more information on one of these set commands, you can type the
 command without any parameters and it will show you information on this
 command. For example:
 
-*/minigame set <MinigameName> lives*
+`/minigame set `<MinigameName>` lives`
 
 Will tell you how the lives parameter works along with what arguments it
 requires.
