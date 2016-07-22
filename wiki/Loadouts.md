@@ -67,6 +67,6 @@ assigned to all Minigames (as long as a [Loadout
 Sign](/wiki/Minigame_Signs "wikilink") can select them). To access the global
 loadouts, issue the following command:
 
-*/minigame globalloadout*
+`/minigame globalloadout`
 
 Global loadouts work in the exact same way as regular loadouts.
