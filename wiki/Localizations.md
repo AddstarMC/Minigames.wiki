@@ -22,17 +22,19 @@ below.
 4.  Edit this newly created file as you please. Follow the code below
     for reference:
 
-` lang:`  
-`   info: Minigames default language (Australian English) # A general description`  
-`   version: 1.6.0 # The Minigames version, if this is different to the actual version of Minigames, `  
-`                  # the language file will not work`  
-` player:`  
-`   join:`  
-`     consMsg: `“`%s`` ``joined`` ``%s`”` # You can only edit the message, do not change `“`consMsg`”`.`  
-`     plyMsg: `“`%s`` ``has`` ``joined`` ``%s`”  
-`     plyInfo: `“`You`` ``have`` ``started`` ``a`` ``%s`` ``Minigame,`` ``type`` ``/minigame`` ``quit`` ``to`` ``exit.`”  
-`     # Values such as %s and %d refer to Minigame set values and come up in the order Minigames sets`  
-`     # for example, `“`%s`` ``has`` ``joined`` ``%s`”` would be changed to `“`_Razz_`` ``has`` ``joined`` ``TestMinigame`”
+``` yaml
+  lang:
+    info: Minigames default language (Australian English) # A general description
+    version: 1.6.0 # The Minigames version, if this is different to the actual version of Minigames, 
+                   # the language file will not work
+  player:
+    join:
+      consMsg: "%s joined %s" # You can only edit the message, do not change "consMsg".
+      plyMsg: "%s has joined %s"
+      plyInfo: "You have started a %s Minigame, type /minigame quit to exit."
+      # Values such as %s and %d refer to Minigame set values and come up in the order Minigames sets
+      # for example, "%s has joined %s" would be changed to "_Razz_ has joined TestMinigame"
+```
 
 Once you have finished modifying the language file, open up the main
 config file, located in “Minigames/config.yml”. Under the “lang”
