@@ -4,8 +4,9 @@ permalink: wiki/Infection_Tutorial/
 layout: wiki
 ---
 
-Before starting this tutorial, I suggest you read the first tutorial,
-[Introduction to Creating
+This tutorial walks you through creating an Infection game (which uses a
+game mechanic based off zombie games). Before starting this tutorial,
+please read the tutorial [Introduction to Creating
 Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink"). This will
 tell you the basics of setting up a Minigame.
 
