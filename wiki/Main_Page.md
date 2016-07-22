@@ -10,7 +10,7 @@ expanding.
 
 Minigames was created for players to play games within a server and win
 prizes for completion, also to let players play PvP games without the
-risk of losing their hard earned items and XP. Minigames also reward
+risk of losing their hard earned items and XP. Minigames also rewards
 players for completing each Minigame, or with PvP Minigames, the player
 can be rewarded with 'bets' that players make before they start the
 Minigame. These bets can be in Economy money or preset items.
@@ -19,9 +19,6 @@ These Minigames can be created in any style the player wishes, for
 example, parkour jump puzzles, mazes and treasure hunts. As well as PvP
 games like CTF, races and more. You are given a lot of options to add to
 each Minigame individually, so they are all completely customisable.
-
-Bukkit link:
-[dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)
 
 <div style="width:100%;height:300px">
 <div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
@@ -47,15 +44,25 @@ Bukkit link:
 <div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
 ### Version History
 
-**Previous Version:** 1.6.4
+**Previous Version:** 1.7.0
 
-**Current Version:** [1.7.0](/wiki/Changelog "wikilink")
+**Current Version:**
+[1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)\]
 
-**Development Version:**
-[1.7.0](http://jenkins.addstar.com.au/job/Minigames/)
+</div>
+<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
+### Useful Links
 
-**NOTICE:** Development versions are not approved by the BukkitDev team
-and may break or cause issues with your Minigames. Use at your own risk!
+Source code is [Available on
+Git](https://github.com/AddstarMC/Minigames)
+
+Compiled builds can be found on the [AddstarMC Jenkins
+Server](http://jenkins.addstar.com.au/job/Minigames/)
+
+Bukkit link:
+[dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)
+
+The original developer of the Minigames plugin is `_Razz_`
 
 </div>
 </div>
