@@ -11,7 +11,7 @@ and Treasure Hunt.
 
 To set a Minigame type, the following command is used:
 
-*/minigame set \[MinigameName\] type \[Type\]*
+`/minigame set [MinigameName] type [Type]`
 
 Or can be set in the menu.
 
@@ -48,8 +48,8 @@ Once this game type is won, all restore blocks and player changes made
 within the Minigame will be restored back to the way the Minigame was
 before it started.
 
-You can set this game type ingame by typing: /minigame set <Minigame>
-type FREE\_FOR\_ALL
+You can set this game type ingame by typing:
+`/minigame set `<Minigame>` type FREE_FOR_ALL`
 
 Teams
 -----
@@ -71,7 +71,7 @@ game is to find a chest hidden randomly in the world, set up in an area
 of choosing and a predefined radius. The players can find this chest
 using a series of subtle clues that are given out over the time the
 treasure hunt is running (defaults to 1 hour). The players also have a
-hint command (*/minigame hint*) that will give them a personal clue to
+hint command (`/minigame hint`) that will give them a personal clue to
 how close they are to the chest, along with all the current global clues
 that have already been given out. The player can only use this hint
 command once every 5 minutes so finding the treasure is still difficult.
@@ -86,5 +86,5 @@ versions, treasure hunt used the default loadout to create the random
 treasure. In this case, there was no item rarity or groups so many items
 had to be added to be considered common.
 
-You can set this game type ingame by typing: /minigame set <Minigame>
-type TREASURE\_HUNT
+You can set this game type ingame by typing:
+`/minigame set `<Minigame>` type TREASURE_HUNT`
