@@ -24,24 +24,24 @@ Step 2: Setting the Type
 ------------------------
 
 You'll need to set the type to Free for all (or teams if you so desire).
-You can do this via the Minigame Menu (*/minigame edit <MinigameName>*)
+You can do this via the Minigame Menu (`/minigame edit `<MinigameName>)
 and selecting the desired Minigame Type. (For more info on the menu
 options, see [Menu System](/wiki/Menu_System "wikilink")).
 
 Alternatively, execute the following command:
 
-*/minigame set <MinigameName> type free\_for\_all*
+`/minigame set `<MinigameName>` type free_for_all`
 
 For race, it is best to use the score type “custom”. You can also set
 this via the Minigame Menu or by executing the following command:
 
-*/minigame set <MinigameName> scoretype custom*
+`/minigame set `<MinigameName>` scoretype custom`
 
 Now if you were to join a game with just these settings, the game would
 report a “Score to Win”. To remove this message, set the max score to 0.
 You can do this via the Minigame Menu or by executing this command:
 
-*/minigame set <MinigameName> maxscore 0*
+`/minigame set `<MinigameName>` maxscore 0`
 
 Step 3: Allowing checkpoints and reverting
 ------------------------------------------
@@ -52,7 +52,7 @@ You can do this via the Minigame Menu under the player settings,
 changing *Enable Multiplayer Checkpoints* to true, or you can execute
 the following command:
 
-*/minigame set <MinigameName> mpcheckpoints true*
+`/minigame set `<MinigameName>` mpcheckpoints true`
 
 Step 4: Setting up signs
 ------------------------

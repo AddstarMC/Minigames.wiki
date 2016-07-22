@@ -6,25 +6,25 @@ Please make sure you have read over [[Introduction to Creating Minigames]] befor
 
 == Step 2: Setting the Type ==
 
-You'll need to set the type to Free for all (or teams if you so desire). You can do this via the Minigame Menu (''/minigame edit <MinigameName>'') and selecting the desired Minigame Type. (For more info on the menu options, see [[Menu System]]).
+You'll need to set the type to Free for all (or teams if you so desire). You can do this via the Minigame Menu (<code>/minigame edit <MinigameName></code>) and selecting the desired Minigame Type. (For more info on the menu options, see [[Menu System]]).
 
 Alternatively, execute the following command:
 
-''/minigame set <MinigameName> type free_for_all''
+<code>/minigame set <MinigameName> type free_for_all</code>
 
 For race, it is best to use the score type "custom". You can also set this via the Minigame Menu or by executing the following command:
 
-''/minigame set <MinigameName> scoretype custom''
+<code>/minigame set <MinigameName> scoretype custom</code>
 
 Now if you were to join a game with just these settings, the game would report a "Score to Win". To remove this message, set the max score to 0. You can do this via the Minigame Menu or by executing this command:
 
-''/minigame set <MinigameName> maxscore 0''
+<code>/minigame set <MinigameName> maxscore 0</code>
 
 == Step 3: Allowing checkpoints and reverting ==
 
 If you want your race game to use checkpoints and allow players to revert if they get stuck, you'll need to turn on multiplayer reverting. You can do this via the Minigame Menu under the player settings, changing ''Enable Multiplayer Checkpoints'' to true, or you can execute the following command:
 
-''/minigame set <MinigameName> mpcheckpoints true''
+<code>/minigame set <MinigameName> mpcheckpoints true</code>
 
 == Step 4: Setting up signs ==
 
