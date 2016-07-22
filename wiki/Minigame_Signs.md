@@ -58,7 +58,7 @@ For the usage in Singleplayer, the sign must be added to the flags
 portion of the Minigame. This can be accessed via command or via the
 menu. The command for this is:
 
-*/minigame set <Minigame> flags add <FlagName>*
+`/minigame set `<Minigame>` flags add `<FlagName>
 
 The name can then be put onto the third line of the Flag Sign.
 
