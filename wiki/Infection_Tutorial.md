@@ -17,13 +17,13 @@ Once you've understood the basics, its fairly simple to get started.
 Firstly create a Minigame with the gametype “Teams” and the score type
 “Infection”. To do this use the following commands:
 
-*/minigame create MyInfectionMinigame teams*
+`/minigame create MyInfectionMinigame teams`
 
 Alternatively, you can use the Minigame Menu to set the [Minigame
 Type](/wiki/Minigame_Types "wikilink") and [Score
-Type](/wiki/Score_Types "wikilink"). (*/minigame edit MyInfectionMinigame*)
+Type](/wiki/Score_Types "wikilink"). (`/minigame edit MyInfectionMinigame`)
 
-*/minigame set MyInfectionMinigame scoretype infection*
+`/minigame set MyInfectionMinigame scoretype infection`
 
 Step 2: Set up the required locations
 -------------------------------------
@@ -58,14 +58,14 @@ For an infection game to work correctly, you need to set up a couple of
 things. Firstly you'll need to set the default winner to blue team, to
 do this do:
 
-*/minigame set MyInfectionMinigame defaultwinner blue*
+`/minigame set MyInfectionMinigame defaultwinner blue`
 
 And you will also need a timer for the survivors to win. To do this, you
 can change the Timer option in the Minigame Menu (see [Menu
 System](/wiki/Menu_System "wikilink") for details on using the timer options),
 or execute the following command:
 
-*/minigame set MyInfectionMinigame timer <time length>*
+`/minigame set MyInfectionMinigame timer <time length>`
 
 Putting “m” at the end of the time length will make the number input use
 Minutes instead of seconds.
@@ -86,7 +86,7 @@ Infected.
 
 There are also lots of options that can be changed within Infection, you
 can browse through the Minigame Menu and see what there is available or
-look through */minigame info <Minigame>*.
+look through `/minigame info `<Minigame>.
 
 Using the Preset
 ----------------
@@ -95,6 +95,6 @@ Alternatively there is a preset to auto configure Infection. This adds
 the settings above all in one command and auto configures the
 [loadouts](loadouts "wikilink"). The command is as follows:
 
-*/minigame set <Minigame> preset Infection*
+`/minigame set `<Minigame>` preset Infection`
 
 The only thing left to set up is the spawn points and other locations.

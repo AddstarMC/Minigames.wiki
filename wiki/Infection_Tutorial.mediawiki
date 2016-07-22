@@ -4,11 +4,11 @@ This tutorial walks you through creating an Infection game (which uses a game me
 
 Once you've understood the basics, its fairly simple to get started. Firstly create a Minigame with the gametype "Teams" and the score type "Infection". To do this use the following commands:
 
-''/minigame create MyInfectionMinigame teams''
+<code>/minigame create MyInfectionMinigame teams</code>
 
-Alternatively, you can use the Minigame Menu to set the [[Minigame Types|Minigame Type]] and [[Score Types|Score Type]]. (''/minigame edit MyInfectionMinigame'')
+Alternatively, you can use the Minigame Menu to set the [[Minigame Types|Minigame Type]] and [[Score Types|Score Type]]. (<code>/minigame edit MyInfectionMinigame</code>)
 
-''/minigame set MyInfectionMinigame scoretype infection''
+<code>/minigame set MyInfectionMinigame scoretype infection</code>
 
 ==Step 2: Set up the required locations==
 
@@ -26,11 +26,11 @@ Visit the [[Loadouts]] page for more information on configuring loadouts.
 
 For an infection game to work correctly, you need to set up a couple of things. Firstly you'll need to set the default winner to blue team, to do this do:
 
-''/minigame set MyInfectionMinigame defaultwinner blue''
+<code>/minigame set MyInfectionMinigame defaultwinner blue</code>
 
 And you will also need a timer for the survivors to win. To do this, you can change the Timer option in the Minigame Menu (see [[Menu System]] for details on using the timer options), or execute the following command:
 
-''/minigame set MyInfectionMinigame timer <time length>''
+<code>/minigame set MyInfectionMinigame timer &lt;time length&gt;</code>
 
 Putting "m" at the end of the time length will make the number input use Minutes instead of seconds.
 
@@ -40,12 +40,12 @@ Of course this is one option for infection. You could also set the game so the p
 
 Make sure you enable the Minigame before you try join. To do this, open the Minigame Menu and change the enabled option so that it shows as ''true''. Also don't forget to set up the minimum and maximum players that can play the game. Infection currently selects 18% of the players in the Minigame to be the initial infected, so more players means more Infected.
 
-There are also lots of options that can be changed within Infection, you can browse through the Minigame Menu and see what there is available or look through ''/minigame info <Minigame>''.
+There are also lots of options that can be changed within Infection, you can browse through the Minigame Menu and see what there is available or look through <code>/minigame info <Minigame></code>.
 
 ==Using the Preset==
 
 Alternatively there is a preset to auto configure Infection. This adds the settings above all in one command and auto configures the [[loadouts]]. The command is as follows:
 
-''/minigame set <Minigame> preset Infection''
+<code>/minigame set <Minigame> preset Infection</code>
 
 The only thing left to set up is the spawn points and other locations.
