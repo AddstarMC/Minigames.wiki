@@ -41,8 +41,8 @@ each Minigame individually, so they are all completely customisable.
                                                                                                                                                       
  Bukkit link: [dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)                                              
                                                                                                                                                       
- The original developer of the Minigames plugin is `_Razz_`                                                                                           | <b>Version History</b> **Previous Version:** 1.7.0                                                                                                    
+ The original developer of the Minigames plugin is `_Razz_`                                                                                           | <b>Version History</b> **Current Version:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)                                        
                                                                                                                                                          
-  **Current Version:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)\]                                                              |
+  **Previous Version:** 1.7.0                                                                                                                            |
 
 

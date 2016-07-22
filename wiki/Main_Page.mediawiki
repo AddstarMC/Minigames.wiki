@@ -44,9 +44,9 @@ Bukkit link: [http://dev.bukkit.org/bukkit-plugins/minigames/ dev.bukkit.org/buk
 
 The original developer of the Minigames plugin is <code>_Razz_</code>
 | <b>Version History</b>
-'''Previous Version:''' 1.7.0
+'''Current Version:''' [https://github.com/AddstarMC/Minigames/commits/master 1.9.0.166]
 
-'''Current Version:''' [https://github.com/AddstarMC/Minigames/commits/master 1.9.0.166]]
+'''Previous Version:''' 1.7.0
 
 <!-- '''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.7.0]
 
