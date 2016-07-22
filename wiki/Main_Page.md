@@ -20,50 +20,29 @@ example, parkour jump puzzles, mazes and treasure hunts. As well as PvP
 games like CTF, races and more. You are given a lot of options to add to
 each Minigame individually, so they are all completely customisable.
 
-<div style="width:100%;height:300px">
-<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
-### The Basics
+|                                                                                                                                                     |                                                                                                                                                       |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <b>The Basics</b>                                                                                                                                   
+                                                                                                                                                      
+ |                                             |                                                           |                                       |  
+ |---------------------------------------------|-----------------------------------------------------------|---------------------------------------|  
+ | [Minigame Types](/wiki/Minigame_Types "wikilink") | [Minigame Tool](Minigame_Tool "wikilink")                 | [Score Types](Score_Types "wikilink") |  
+ | [Minigame Signs](/wiki/Minigame_Signs "wikilink") | [Commands](Commands "wikilink")                           | [Permissions](Permissions "wikilink") |  
+ | [Menu System](/wiki/Menu_System "wikilink")       | [Minigame Regeneration](Minigame_Regeneration "wikilink") |                                          | <b>Tutorials</b>                                                                                                                                      
+                                                                                                                                                         
+  |                                                                                     |                                                             |  
+  |-------------------------------------------------------------------------------------|-------------------------------------------------------------|  
+  | [Introduction to Creating Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink")         |  
+  | [Race Tutorial](/wiki/Race_Tutorial "wikilink")                                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |  
+  | [Regions and Nodes Tutorial](/wiki/Regions_and_Nodes_Tutorial "wikilink")                 |                                                                |
+| <b>Useful Links</b> Source code is [Available on Git](https://github.com/AddstarMC/Minigames)                                                       
+                                                                                                                                                      
+ Compiled builds can be found on the [AddstarMC Jenkins Server](http://jenkins.addstar.com.au/job/Minigames/)                                         
+                                                                                                                                                      
+ Bukkit link: [dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)                                              
+                                                                                                                                                      
+ The original developer of the Minigames plugin is `_Razz_`                                                                                           | <b>Version History</b> **Previous Version:** 1.7.0                                                                                                    
+                                                                                                                                                         
+  **Current Version:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)\]                                                              |
 
-|                                             |                                                           |                                       |
-|---------------------------------------------|-----------------------------------------------------------|---------------------------------------|
-| [Minigame Types](/wiki/Minigame_Types "wikilink") | [Minigame Tool](Minigame_Tool "wikilink")                 | [Score Types](Score_Types "wikilink") |
-| [Minigame Signs](/wiki/Minigame_Signs "wikilink") | [Commands](Commands "wikilink")                           | [Permissions](Permissions "wikilink") |
-| [Menu System](/wiki/Menu_System "wikilink")       | [Minigame Regeneration](Minigame_Regeneration "wikilink") |
-
-</div>
-<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
-### Tutorials
-
-|                                                                                     |                                                             |
-|-------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| [Introduction to Creating Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink")         |
-| [Race Tutorial](/wiki/Race_Tutorial "wikilink")                                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |
-| [Regions and Nodes Tutorial](/wiki/Regions_and_Nodes_Tutorial "wikilink")                 |
-
-</div>
-<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
-### Version History
-
-**Previous Version:** 1.7.0
-
-**Current Version:**
-[1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)\]
-
-</div>
-<div style="width:32%;height:70%;float:left;border-style:solid;border-width:1px;border-color:gray;padding:10px">
-### Useful Links
-
-Source code is [Available on
-Git](https://github.com/AddstarMC/Minigames)
-
-Compiled builds can be found on the [AddstarMC Jenkins
-Server](http://jenkins.addstar.com.au/job/Minigames/)
-
-Bukkit link:
-[dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)
-
-The original developer of the Minigames plugin is `_Razz_`
-
-</div>
-</div>
 
