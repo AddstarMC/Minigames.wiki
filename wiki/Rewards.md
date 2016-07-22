@@ -24,7 +24,7 @@ very common to very rare. The easiest way to modify rewards rarity is
 via the Minigame menu. Although the rarity can be set initially via the
 reward command.
 
-*/minigame set <Minigame> reward add <ItemName> <Rarity>*
+`/minigame set `<Minigame>` reward add `<ItemName>` `<Rarity>
 
 | Rarity      | Chance (%) |
 |-------------|------------|

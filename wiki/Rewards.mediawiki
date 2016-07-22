@@ -4,7 +4,7 @@ When a player wins a Minigame, they can be awarded for doing so. The reward syst
 
 One of the new features of 1.6.0 is reward rarity. Multiple items or money can be added to the rewards with varying rarities, ranging from very common to very rare. The easiest way to modify rewards rarity is via the Minigame menu. Although the rarity can be set initially via the reward command.
 
-''/minigame set <Minigame> reward add <ItemName> <Rarity>''
+<code>/minigame set <Minigame> reward add <ItemName> <Rarity></code>
 
 {| class="wikitable"
 |-
