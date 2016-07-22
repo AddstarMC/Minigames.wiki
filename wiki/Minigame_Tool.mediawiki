@@ -1,6 +1,6 @@
 One of the new features that was added in Minigames 1.6.0 is the Minigame tool. This was created in the purpose of simplifying location selections, instead of complicated commands with no visual help. The Minigame tool has the following modes, each can be selected via:
 
-"''/minigame tool <Mode>''":
+<code>/minigame tool <Mode></code>
 
 * Start
 * End
@@ -10,15 +10,15 @@ One of the new features that was added in Minigames 1.6.0 is the Minigame tool. 
 * Degenarea (Degeneration floor area)
 * Restoreblock (Block to be restored every game)
 
-Along with these modes, there are also visual selection helpers. Once in one of the modes, simply type "''/minigame tool select''" and the area/locations assigned to that mode will be visually represented with skulls for locations or a diamond block outline of the area. 
+Along with these modes, there are also visual selection helpers. Once in one of the modes, simply type <code>/minigame tool select</code> and the area/locations assigned to that mode will be visually represented with skulls for locations or a diamond block outline of the area. 
 
-Typing "''/minigame tool deselect''" will deselect anything selected in the current mode.
+Typing <code>/minigame tool deselect</code> will deselect anything selected in the current mode.
 
 == Creating/Removing start points ==
 
 Start points can be created or removed simply using the tool. '''Right Click''' will create a new start location at the position you are standing, the player that spawns at that point will also face in that direction. As per the Minigames Spawn mechanic (for easy game balance), players will initially spawn in the order you created the start points, if the game allows players to respawn, players will spawn at any of the points (eg. 1st point will be for player 1, 2nd will be player 2 etc).
 
-To remove a start point, simply show the start points using "''/minigame tool select''" and '''Left Click''' them using the tool.
+To remove a start point, simply show the start points using <code>/minigame tool select</code> and '''Left Click''' them using the tool.
 
 == Creating End, Quit and Lobby locations ==
 

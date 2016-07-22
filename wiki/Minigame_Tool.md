@@ -9,7 +9,7 @@ Minigame tool. This was created in the purpose of simplifying location
 selections, instead of complicated commands with no visual help. The
 Minigame tool has the following modes, each can be selected via:
 
-“*/minigame tool <Mode>*”:
+`/minigame tool `<Mode>
 
 -   Start
 -   End
@@ -20,12 +20,12 @@ Minigame tool has the following modes, each can be selected via:
 -   Restoreblock (Block to be restored every game)
 
 Along with these modes, there are also visual selection helpers. Once in
-one of the modes, simply type “*/minigame tool select*” and the
+one of the modes, simply type `/minigame tool select` and the
 area/locations assigned to that mode will be visually represented with
 skulls for locations or a diamond block outline of the area.
 
-Typing “*/minigame tool deselect*” will deselect anything selected in
-the current mode.
+Typing `/minigame tool deselect` will deselect anything selected in the
+current mode.
 
 Creating/Removing start points
 ------------------------------
@@ -38,8 +38,8 @@ players will initially spawn in the order you created the start points,
 if the game allows players to respawn, players will spawn at any of the
 points (eg. 1st point will be for player 1, 2nd will be player 2 etc).
 
-To remove a start point, simply show the start points using “*/minigame
-tool select*” and **Left Click** them using the tool.
+To remove a start point, simply show the start points using
+`/minigame tool select` and **Left Click** them using the tool.
 
 Creating End, Quit and Lobby locations
 --------------------------------------
