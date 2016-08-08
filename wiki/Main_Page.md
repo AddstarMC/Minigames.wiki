@@ -43,8 +43,8 @@ each Minigame individually, so they are all completely customisable.
                                                                                                                                                       
  Bukkit link: [dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/) (no longer maintained)                       
                                                                                                                                                       
- The original developer of the Minigames plugin is `_Razz_`                                                                                           | <b>Version History</b> **Current Dev Version:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)                                    
+ The original developer of the Minigames plugin is `_Razz_` and is now maintained by [AddstarMC](http://addstar.com.au/)                              | <b>Version History</b> **Current Release Version:** [1.8.0](https://www.spigotmc.org/resources/minigames.19687/history)                               
                                                                                                                                                          
-  **Current Release Version:** 1.8.0                                                                                                                     |
+  **Latest Dev Build:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)                                                               |
 
 

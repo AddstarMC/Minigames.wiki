@@ -44,16 +44,12 @@ SpigotMC Project Page: [https://www.spigotmc.org/resources/minigames.19687/ http
 
 Bukkit link: [http://dev.bukkit.org/bukkit-plugins/minigames/ dev.bukkit.org/bukkit-plugins/minigames] (no longer maintained)
 
-The original developer of the Minigames plugin is <code>_Razz_</code>
+The original developer of the Minigames plugin is <code>_Razz_</code> and is now maintained by [http://addstar.com.au/ AddstarMC]
 | <b>Version History</b>
-'''Current Dev Version:''' [https://github.com/AddstarMC/Minigames/commits/master 1.9.0.166]
+'''Current Release Version:''' [https://www.spigotmc.org/resources/minigames.19687/history 1.8.0]
 
-'''Current Release Version:''' 1.8.0
+'''Latest Dev Build:''' [https://github.com/AddstarMC/Minigames/commits/master 1.9.0.166]
 
-<!-- '''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.7.0]
-
-'''NOTICE:''' Development versions are not approved by the BukkitDev team and may break or cause issues with your Minigames. Use at your own risk!
- -->
 |}
 
 <!-- {{Languages|Main Page}} (This needs to be fixed)-->
