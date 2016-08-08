@@ -36,17 +36,19 @@ These Minigames can be created in any style the player wishes, for example, park
 |}
 |- style="vertical-align:top;" 
 | <b>Useful Links</b>
-Source code is [https://github.com/AddstarMC/Minigames Available on Git]
+Source code is [https://github.com/AddstarMC/Minigames Available on GitHub]
 
-Compiled builds can be found on the [http://jenkins.addstar.com.au/job/Minigames/ AddstarMC Jenkins Server]
+Development builds can be found on the [http://jenkins.addstar.com.au/job/Minigames/ AddstarMC Dev Build Server]
 
-Bukkit link: [http://dev.bukkit.org/bukkit-plugins/minigames/ dev.bukkit.org/bukkit-plugins/minigames]
+SpigotMC Project Page: [https://www.spigotmc.org/resources/minigames.19687/ https://www.spigotmc.org/resources/minigames.19687/]
+
+Bukkit link: [http://dev.bukkit.org/bukkit-plugins/minigames/ dev.bukkit.org/bukkit-plugins/minigames] (no longer maintained)
 
 The original developer of the Minigames plugin is <code>_Razz_</code>
 | <b>Version History</b>
-'''Current Version:''' [https://github.com/AddstarMC/Minigames/commits/master 1.9.0.166]
+'''Current Dev Version:''' [https://github.com/AddstarMC/Minigames/commits/master 1.9.0.166]
 
-'''Previous Version:''' 1.7.0
+'''Current Release Version:''' 1.8.0
 
 <!-- '''Development Version:''' [http://jenkins.addstar.com.au/job/Minigames/ 1.7.0]
 

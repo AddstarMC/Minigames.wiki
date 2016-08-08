@@ -35,14 +35,16 @@ each Minigame individually, so they are all completely customisable.
   | [Introduction to Creating Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") | [Infection Tutorial](Infection_Tutorial "wikilink")         |  
   | [Race Tutorial](/wiki/Race_Tutorial "wikilink")                                           | [Treasure Hunt Tutorial](Treasure_Hunt_Tutorial "wikilink") |  
   | [Regions and Nodes Tutorial](/wiki/Regions_and_Nodes_Tutorial "wikilink")                 |                                                                |
-| <b>Useful Links</b> Source code is [Available on Git](https://github.com/AddstarMC/Minigames)                                                       
+| <b>Useful Links</b> Source code is [Available on GitHub](https://github.com/AddstarMC/Minigames)                                                    
                                                                                                                                                       
- Compiled builds can be found on the [AddstarMC Jenkins Server](http://jenkins.addstar.com.au/job/Minigames/)                                         
+ Development builds can be found on the [AddstarMC Dev Build Server](http://jenkins.addstar.com.au/job/Minigames/)                                    
                                                                                                                                                       
- Bukkit link: [dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)                                              
+ SpigotMC Project Page: [<https://www.spigotmc.org/resources/minigames.19687/>](https://www.spigotmc.org/resources/minigames.19687/)                  
                                                                                                                                                       
- The original developer of the Minigames plugin is `_Razz_`                                                                                           | <b>Version History</b> **Current Version:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)                                        
+ Bukkit link: [dev.bukkit.org/bukkit-plugins/minigames](http://dev.bukkit.org/bukkit-plugins/minigames/) (no longer maintained)                       
+                                                                                                                                                      
+ The original developer of the Minigames plugin is `_Razz_`                                                                                           | <b>Version History</b> **Current Dev Version:** [1.9.0.166](https://github.com/AddstarMC/Minigames/commits/master)                                    
                                                                                                                                                          
-  **Previous Version:** 1.7.0                                                                                                                            |
+  **Current Release Version:** 1.8.0                                                                                                                     |
 
 
