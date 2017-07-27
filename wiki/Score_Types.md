@@ -82,7 +82,7 @@ Juggernaut
 ----------
 
 This score type can only be used in the Teams Minigame Type, you cannot
-create teams as it's technically a Free For All.
+create teams as it's technically a not a teams minigame.
 
 When the game starts, one person at random is selected to be the
 Juggernaut and the rest of the players are scattered throughout the rest
