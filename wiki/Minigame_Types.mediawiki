@@ -18,6 +18,8 @@ The most common Minigame using this type is Parkour, but there are many combinat
 
 '''Multiplayer''' is the updated minigame type that replaces Free For All and Teams Minigame Types. Adding teams to minigame would make it works as old Team type, while not adding would work like old FFA Type.
 
+You can set this game type ingame by typing: <code>/minigame set <Minigame> type Multiplayer</code>
+
 == Free For All(Old) ==
 
 '''Free For All''' (FFA) is the second Minigame type available. This is your standard deathmatch type usually based around PVP. [[Score Types]] may be used with this Minigame type but are not required. As of Minigames 1.6.0, this game type must be used to create race Minigames.

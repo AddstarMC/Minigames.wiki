@@ -42,6 +42,9 @@ Multiplayer
 and Teams Minigame Types. Adding teams to minigame would make it works
 as old Team type, while not adding would work like old FFA Type.
 
+You can set this game type ingame by typing:
+`/minigame set `<Minigame>` type Multiplayer`
+
 Free For All(Old)
 -----------------
 
