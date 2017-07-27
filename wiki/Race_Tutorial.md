@@ -30,7 +30,7 @@ options, see [Menu System](/wiki/Menu_System "wikilink")).
 
 Alternatively, execute the following command:
 
-`/minigame set `<MinigameName>` type free_for_all`
+`/minigame set `<MinigameName>` type multiplayer`
 
 For race, it is best to use the score type “custom”. You can also set
 this via the Minigame Menu or by executing the following command:

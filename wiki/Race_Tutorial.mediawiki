@@ -10,7 +10,7 @@ You'll need to set the type to Free for all (or teams if you so desire). You can
 
 Alternatively, execute the following command:
 
-<code>/minigame set <MinigameName> type free_for_all</code>
+<code>/minigame set <MinigameName> type multiplayer</code>
 
 For race, it is best to use the score type "custom". You can also set this via the Minigame Menu or by executing the following command:
 
