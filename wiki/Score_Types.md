@@ -37,13 +37,13 @@ will win.
 CTF
 ---
 
-This is the capture the flag score type that can be used in Free For All
-and Teams [Minigame Types](/wiki/Minigame_Types "wikilink"). There are 3 flags
-that can be used in this type, the red flag, the blue flag and the
-neutral flag. The red and blue flags can only be taken by the opposing
-teams, and can only be used in team deathmatch. The neutral flag can be
-taken by any player and can be used in both deathmatch and team
-deathmatch.
+This is the capture the flag score type that can be used in Both
+non-team and teams [Minigame Types](/wiki/Minigame_Types "wikilink"). There
+are 3 flags that can be used in this type, the red flag, the blue flag
+and the neutral flag. The red and blue flags can only be taken by the
+opposing teams, and can only be used in team deathmatch. The neutral
+flag can be taken by any player and can be used in both deathmatch and
+team deathmatch.
 
 Teams can capture the enemy flag on their own flag, or they can use a
 Minigame capture sign, which can also be assigned to red, blue and

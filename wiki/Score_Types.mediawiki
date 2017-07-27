@@ -16,7 +16,7 @@ This is for PvP type Minigames and can be used in both Free For All and Teams [[
 
 == CTF ==
 
-This is the capture the flag score type that can be used in Free For All and Teams [[Minigame Types]]. There are 3 flags that can be used in this type, the red flag, the blue flag and the neutral flag. The red and blue flags can only be taken by the opposing teams, and can only be used in team deathmatch. The neutral flag can be taken by any player and can be used in both deathmatch and team deathmatch.
+This is the capture the flag score type that can be used in Both non-team and teams [[Minigame Types]]. There are 3 flags that can be used in this type, the red flag, the blue flag and the neutral flag. The red and blue flags can only be taken by the opposing teams, and can only be used in team deathmatch. The neutral flag can be taken by any player and can be used in both deathmatch and team deathmatch.
 
 Teams can capture the enemy flag on their own flag, or they can use a Minigame capture sign, which can also be assigned to red, blue and neutral. These capture signs work in a similar way to the flags. Anyone can capture on a neutral capture sign, and the team capture signs only allow that team to capture on it (i.e. only red players can capture on a red capture sign)
 
