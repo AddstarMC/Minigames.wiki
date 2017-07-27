@@ -35,8 +35,15 @@ The most common Minigame using this type is Parkour, but there are many
 combinations available including ways to force a player to build to the
 end or even mazes.
 
-Free For All
-------------
+Multiplayer
+-----------
+
+**Multiplayer** is the updated minigame type that replaces Free For All
+and Teams Minigame Types. Adding teams to minigame would make it works
+as old Team type, while not adding would work like old FFA Type.
+
+Free For All(Old)
+-----------------
 
 **Free For All** (FFA) is the second Minigame type available. This is
 your standard deathmatch type usually based around PVP. [Score
@@ -51,8 +58,8 @@ before it started.
 You can set this game type ingame by typing:
 `/minigame set `<Minigame>` type FREE_FOR_ALL`
 
-Teams
------
+Teams(Old)
+----------
 
 **Teams** is another type thats available. It was recently updated to
 use Minecraft's built in score boards and teams, allowing for server
