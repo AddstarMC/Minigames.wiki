@@ -2,9 +2,9 @@ This tutorial walks you through creating an Infection game (which uses a game me
 
 ==Step 1: Preparing the Minigame==
 
-Once you've understood the basics, its fairly simple to get started. Firstly create a Minigame with the gametype "Teams" and the score type "Infection". To do this use the following commands:
+Once you've understood the basics, its fairly simple to get started. Firstly create a Minigame with the gametype "Multiplayer" and the score type "Infection". To do this use the following commands:
 
-<code>/minigame create MyInfectionMinigame teams</code>
+<code>/minigame create MyInfectionMinigame multiplayer</code>
 
 Alternatively, you can use the Minigame Menu to set the [[Minigame Types|Minigame Type]] and [[Score Types|Score Type]]. (<code>/minigame edit MyInfectionMinigame</code>)
 

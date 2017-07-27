@@ -14,10 +14,10 @@ Step 1: Preparing the Minigame
 ------------------------------
 
 Once you've understood the basics, its fairly simple to get started.
-Firstly create a Minigame with the gametype “Teams” and the score type
-“Infection”. To do this use the following commands:
+Firstly create a Minigame with the gametype “Multiplayer” and the score
+type “Infection”. To do this use the following commands:
 
-`/minigame create MyInfectionMinigame teams`
+`/minigame create MyInfectionMinigame multiplayer`
 
 Alternatively, you can use the Minigame Menu to set the [Minigame
 Type](/wiki/Minigame_Types "wikilink") and [Score
