@@ -1,3 +1,5 @@
+*********************** **OUTDATED** ************************************
+
 A Minigame type is the main part of Minigames. Setting this will determine how the Minigame is played. Currently there are 4 types of Minigames that can be played, Single Player, Deathmatch, Team Deathmatch and Race. 
 
 To set a Minigame type, the following command is used:
