@@ -1,8 +1,5 @@
----
-title: Changelog
-permalink: wiki/Changelog/
-layout: wiki
----
+Changelog
+=========
 
 This page shows a complete changelog of Minigames since it was released.
 
