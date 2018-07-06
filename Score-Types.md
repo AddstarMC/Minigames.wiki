@@ -1,8 +1,5 @@
----
-title: Score Types
-permalink: wiki/Score_Types/
-layout: wiki
----
+Score Types
+===
 
 Score types are used to set how a Minigame is played. Currently there
 are 4 score types available for use in deathmatch and team deathmatch.
@@ -27,7 +24,7 @@ Kills
 -----
 
 This is for PvP type Minigames and can be used in both Free For All and
-Teams [Minigame Types](/wiki/Minigame_Types "wikilink"). The players or teams
+Teams [Minigame Types](Minigame-Types). The players or teams
 score will be increased for every player kill. The score limit can also
 be set for this, using minscore and maxscore settings. If no max score
 is set, it will be up to the Minigame timer to complete the game, and
@@ -38,7 +35,7 @@ CTF
 ---
 
 This is the capture the flag score type that can be used in Both
-non-team and teams [Minigame Types](/wiki/Minigame_Types "wikilink"). There
+non-team and teams [Minigame Types](Minigame-Types). There
 are 3 flags that can be used in this type, the red flag, the blue flag
 and the neutral flag. The red and blue flags can only be taken by the
 opposing teams, and can only be used in team deathmatch. The neutral

@@ -1,8 +1,5 @@
----
-title: Rewards
-permalink: wiki/Rewards/
-layout: wiki
----
+Rewards
+===
 
 When a player wins a Minigame, they can be awarded for doing so. The
 reward system in Minigames has been updated in 1.6.0 to allow for more
@@ -24,7 +21,7 @@ very common to very rare. The easiest way to modify rewards rarity is
 via the Minigame menu. Although the rarity can be set initially via the
 reward command.
 
-`/minigame set `<Minigame>` reward add `<ItemName>` `<Rarity>
+`/minigame set <Minigame> reward add <ItemName> <Rarity>`
 
 | Rarity      | Chance (%) |
 |-------------|------------|

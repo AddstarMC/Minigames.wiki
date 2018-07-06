@@ -1,8 +1,6 @@
----
-title: Treasure Hunt Tutorial
-permalink: wiki/Treasure_Hunt_Tutorial/
-layout: wiki
----
+Treasure Hunt Tutorial
+===
+
 
 Welcome to the Treasure Hunt tutorial. Treasure hunt is a very different
 game type from the rest of Minigames. Instead of joining this game, it
@@ -26,10 +24,10 @@ at where you are standing will be the centre of the spawning area for
 the treasure hunt, so make sure you choose this area carefully.
 
 If you want to move the centre point, simply set a new start point using
-the [Minigame Tool](/wiki/Minigame_Tool "wikilink") (making sure you delete
+the [Minigame Tool](Minigame-Tool) (making sure you delete
 the original one first), or execute the following command:
 
-`/minigame set `<TreasureHuntName>` start 1`
+`/minigame set <TreasureHuntName> start 1`
 
 This will set the centre point at where you are standing.
 
@@ -40,12 +38,12 @@ For the game to be a treasure hunt, you need to set its type. To do
 this, do one of the following:
 
 Execute this command:
-`/minigame set `<TreasureHuntName>` type treasure_hunt`
+`/minigame set <TreasureHuntName> type treasure_hunt`
 
 **OR**
 
 Open the Minigame Menu via
-`/minigame edit `<TreasureHuntName>`'' and change the Minigame Type to ''Treasure Hunt`.
+`/minigame edit <TreasureHuntName>'' and change the Minigame Type to ''Treasure Hunt`.
 
 If you're using the menu, the next steps will be a lot easier to follow,
 as its all visual.
@@ -60,7 +58,7 @@ But it is entirely up to you where you want your location to be. To set
 the location (this is the name of the location, not the actual point),
 either enter the following command:
 
-`/minigame set `<TreasureHuntName>` location `<Enter the location here>
+`/minigame set <TreasureHuntName> location <Enter the location here>`
 
 **OR**
 
@@ -80,10 +78,10 @@ The Maximum radius is the furthest distance the Treasure Chest can spawn
 from the centre point. By default this is set to 1000, but can be as far
 or as close as you wish. To change this either modify the value in the
 Minigames menu under the treasure hunt page (see [Menu
-System](/wiki/Menu_System "wikilink") for details on changing integers) or
+System](Menu-System) for details on changing integers) or
 execute the following command:
 
-`/minigame set `<TreasureHuntName>` maxradius `<number of blocks>
+`/minigame set <TreasureHuntName> maxradius <number of blocks>`
 
 ### Max Height
 
@@ -105,7 +103,7 @@ To modify the max height simply modify the value in the Minigame Menu
 under treasure hunt where it says *Max Height*, or execute the following
 command:
 
-`/minigame set `<TreasureHuntName>` maxheight `<number of blocks>
+`/minigame set <TreasureHuntName> maxheight <number of blocks>`
 
 ### Min and Max Items
 
@@ -115,19 +113,19 @@ inventory depends on these values. By default its between 0 items
 these values, either modify them in the Minigame menu under the Treasure
 Hunt settings page, or execute the following commands:
 
-`/minigame set `<TreasureHuntName>` mintreasure `<amount of items>
+`/minigame set <TreasureHuntName> mintreasure <amount of items>`
 
 **AND**
 
-`/minigame set `<TreasureHuntName>` maxtreasure `<amount of items>
+`/minigame set <TreasureHuntName> maxtreasure <amount of items>`
 
 Step 5: Adding the Items
 ------------------------
 
 Now for the main part of Treasure Hunt, the treasure items. As of 1.6,
-the items are set up via the [Rewards](/wiki/Rewards "wikilink") system,
+the items are set up via the [Rewards](Rewards) system,
 therefore rarity can be used on each individual item. (For more
-information on setting up rewards, see [Rewards](/wiki/Rewards "wikilink")).
+information on setting up rewards, see [Rewards](Rewards)).
 The treasure hunt will pick the items at random depending on its rarity.
 So if an item is common, it could appear multiple times, depending on
 how many items the treasure hunt can have.
@@ -140,7 +138,7 @@ Depending on what settings you have set in the main config
 hunt stays around could be long or short. By default its an hour. To
 begin the game, simply execute the following command:
 
-`/minigame start `<TreasureHuntName>
+`/minigame start <TreasureHuntName>`
 
 While the treasure hunt is running, it will throw out global hints every
 1/4 of the time thats set (every 15 minutes if default time). These are

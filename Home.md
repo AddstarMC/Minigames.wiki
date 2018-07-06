@@ -42,11 +42,3 @@ Source code is [Available on GitHub](https://github.com/AddstarMC/Minigames)
  *Releases on GitHub:* [Minigames 1.12](https://github.com/AddstarMC/Minigames/releases)
  *Versions on Spigot:* [Minigames 1.12](https://www.spigotmc.org/resources/minigames.19687/history)
 
-Minigames is supported by YourKit Profiler
-
-![https://www.yourkit.com/java/profiler/](https://www.yourkit.com/images/yklogo.png)(https://www.yourkit.com/)
-
-YourKit supports open source projects with its full-featured Java Profiler.
-YourKit, LLC is the creator of [YourKit Java Profiler](https://www.yourkit.com/java/profiler/)
-and [YourKit .NET Profiler](https://www.yourkit.com/.net/profiler/),
-innovative and intelligent tools for profiling Java and .NET applications

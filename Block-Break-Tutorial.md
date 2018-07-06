@@ -1,10 +1,8 @@
----
-title: Block Break Tutorial
-permalink: wiki/Block_Break_Tutorial/
-layout: wiki
----
+ Block Break Tutorial
+===
 
-<youtube>ZRINY9dMEA8</youtube>
+[![](https://img.youtube.com/vi/ZRINY9dMEA8/1.jpg)](https://youtu.be/ZRINY9dMEA8) By
+[AddstarMC](https://www.youtube.com/channel/UCeyC_PEu6BTFW9OM-Yv9KpA)
 
 How to make very simple game, which main goal is to destroy enemy beacon
 and protect ours?
@@ -12,7 +10,7 @@ and protect ours?
 Step 1: Map
 -----------
 
-[Simple map](http://i.imgur.com/ggATFZW.png)
+![Simple map](http://i.imgur.com/ggATFZW.png)
 
 I made a simple beacon map, just to show how it works.  
 You need to make place for: lobby, start location for red/blue team, and
@@ -23,7 +21,7 @@ Step 2: Region additional plugin files
 --------------------------------------
 
 If you didn't install, or you are not sure, check this page about
-[Regions and Nodes Tutorial](/wiki/Regions_and_Nodes_Tutorial "wikilink").
+[Regions and Nodes Tutorial](Regions-and-Nodes-Tutorial).
 
 Step 3: Make a multiplayer game
 -------------------------------

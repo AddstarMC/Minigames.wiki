@@ -3,6 +3,163 @@ Changelog
 
 This page shows a complete changelog of Minigames since it was released.
 
+Minigames 1.12
+---
+### Version 1.12
+**Important**
+- Fix MINIGAMES-156
+This represents a substantive change in the handling of the events MinigameTick and MinigameStart
+prior to this commit these events never executed as the player was passed to the Trigger as null (due to the event holding a collection of all players) now instead the trigger will execute for all players
+```
+public void execute(Trigger trigger, MinigamePlayer player){
+if(player != null && player.getMinigame() != null && player.getMinigame().isSpectator(player)) return;
+if(player == null || player.getMinigame() == null)return;
+```
+Please check your game configs and update as appropriate - you may be wise to remove pre existing Gamestart or Tick triggers
+To be honest having these trigger on a node makes little sense in terms of the game and hence to some extent requires a new ScriptBase object that represents the whole game.
+
+
+**New**
+- Add new Distribution to include regions and minigames one zip downloading!
+- Now populating fields last_updated and entered in the PlayerStats table.  Fields are auto-added at startup to both MySQL and SQLite databases if missing. thanks AlchemistMatt
+- Add Menu item to change displayname settings
+- Update Metrics to bStats
+- We are deprecating the use of `type` to refer to a Scoreboard or Minigame result statistic...Rather than using `type` you should use `stat` and `field`
+  
+    |Options:| |
+    |---|---|
+    |"wins"| field: "total"|
+    |"losses"| field: "total"|
+    |"attempts"| field: "total"|
+    |"time"| field: "min" "max" "total"|
+    |"kills"| field: MaxAndTotal|
+    |"deaths"| field MinAndTotal|
+    |"score"| fieldMaxAndTotal|
+    |"reverts"| field MinAndTotal|
+  
+- Change Particle for display to the barrier particle which is a better for representing objects
+- Add Offhand to Loadouts
+  -The offhand slot id is -106
+  -The offhand slot will be blocked unless the allowOffhand is set to true.
+- Change Lives to accept infinite and start adding new setLive mech to adjust player lives based on node/region actions
+- /minigame info command
+- 
+
+**Fixes**
+- Fix setExp() where it was attempting to set -ve xp ?? that was extracted from the original Player Data
+- Fix tabs in spleef preset
+- Fix Timer tick
+- Additional debugging can be enabled 
+- Fix score checking issue on regions should fix Issue #126
+- Check was inverted Close Issue #126 thanks Noah
+- Use infected percent instead of hardcoded 18%
+- Fixes #145 and #116 where the Start and end event could be called twice if two conditions simultaneously meet conditions.  A new MinigameState.ENDING now exists which is set once the ending event is called and prevents further calls unless that event is cancelled and recalled.  If you call this event you should consider setting the state to ending to prevent other endEvents from being called.  The teams will still be rebalanced when a minigame starts and reteleported if anyone is switched or moved.
+- Adjust StartMinigame for issue #145  - reverted changes to end game after they cause the game not to end will need to review for #116
+- Refactor Join Logic to work with new broken down methods...makes debugging easier
+- Fix Startposition not reset
+- Fixes MInigames-159 PlaySoundsAction throws error if trying to play LEVEL_UP
+- MInigames-155 EventException/NullPointerExeption on Minigame_Timer + Minigame_Timer_Condition
+- Remove ScoreboardType from codebase - you must use the new stats system
+- Fix Kill detection
+- Fix NPE with Addscore
+- Add option to allow modules to add custom metrics as well as check the version of minigames to ensure they are compatible
+- 
+
+Minigames 1.11
+---
+
+### Version 1.11
+**New**
+- Update Scoreboard
+- Add new CTF configuration mechanic to switch off Flags acting as Capture points.
+- We have added a new Team Flag Auto Balance if set to false the team will not be balanced on player death or by switching players. ( resolves issue #97 ) 
+- Update Checker has been set to false by default - this will change when we can reliably check spigot mc for updates.
+- Update to use players displayname or name configurable in the minigame game menu per game.
+- Update to support ssl connections for mysql
+- Add a option to equip a LoadOut on entry to a region.  Previous it just set the players loadout and then it would update when they died etc.  This is controlled by a Switch in the GUI.
+- Add a new Condition - that tests if a player has a specific loadout on entry to a region or clicking a node.
+
+**Fixes**
+- Fix Scores from regions not being checked agains the maxscore
+- Fix to ensure new Loadout condition can be loaded from config
+
+Minigames 1.9
+---
+### Version 1.9
+**New**
+- Added contains entity condition
+    * Checks if a specific entity type is present
+- Added toggle for preventing items being added to the offhand
+
+Minigames 1.8
+---
+### Version 1.8
+**New**
+- Added a new stat system 
+    - Added a new stat system.
+    - Plugins can add custom stats
+    - Stats can have formats. see StatFormat.java
+    - Stats added through MinigameStats
+    - Database has been redesigned
+      - Only 5 tables now:
+        - Players: stores list of all players that have played a game
+        - Minigames: stores list of all minigames
+        - PlayerAttempts: records minigame completion state and time stat
+        - PlayerStats: records players stats per minigame
+        - StatMetadata: records stat settings per minigame
+    - Scoreboard data is now loaded using the new stat system
+    - Converted ScoreboardData to use UUIDs as a key
+    - Created backend system for handling storage of completion statistics
+    - stats can now have display name and format set per minigame
+    - Added menu for changing stat names and formats
+- Added LoadoutAddons. Allows you to add extra loadout mechanics
+- Added a toggle to disable dragon egg teleportation on click
+- Added ability to select team for team score range conditions
+- Added ability to check for item display name and lore on has item
+- Added silent execution option to EXECUTE_COMMAND action
+- Now showing currently set properties for actions and conditions
+  * Shown in the lore of the menu ite
+
+**Fixes**
+- Fixed rollback of a single player's data changing the game state
+- Fixed entity rollback not clearing entity data for destroyed entities
+- Fixed apply potion action erroring
+- Fixed scoreboards only loading half the data they should
+- Fixed database connections issues:
+  * Fixed pool cleanup never being called
+  * Fixed missing release in the stat saver classes
+  * Added ability for pool cleanup to auto release unreleased connections
+    after a timeout
+- Fixed block place and break triggers not working in regions
+- Improved has item condition:
+  * You can now limit where the search takes place
+- Added new conditions and triggers:
+  * Added player damage trigger
+  * Added food change trigger
+  * Added xp change trigger
+  * Added xp range condition
+  * Added food range condition
+  * Added has flag condition
+  * Added flag take trigger
+- Added new tags you can use in execute, message, and broadcast actions
+  * You can either use $<tag> or ${<path>}
+  <tag> is a single word
+  <path> is multiple <tag>'s separated by a period .
+  examples:
+  $player
+  ${player.score}
+  ${team.name}
+- Fixed NPE when calling execute or broadcast action with no player
+- Clean up stored checkpoint saving and add sanity checks
+- Reset player health + extinguish fire when reverting
+  
+  
+
+**Regions**
+- Add TeamPlayerCount condition to Minigames-Regions - thanks RobbotRacoon
+- Added left and right click block triggers for nodes
+
+
 Minigames 1.7
 -------------
 

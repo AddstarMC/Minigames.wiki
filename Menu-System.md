@@ -1,8 +1,5 @@
----
-title: Menu System
-permalink: wiki/Menu_System/
-layout: wiki
----
+ Menu System
+===
 
 As of Minigames 1.6, you can now bring up a menu to modify a Minigame.
 The menu is an interactive GUI created using the inventory and

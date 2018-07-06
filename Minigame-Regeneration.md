@@ -1,4 +1,4 @@
-title: Minigame Regeneration
+Minigame Regeneration
 ============================
 
 Minigames 1.6.2+
