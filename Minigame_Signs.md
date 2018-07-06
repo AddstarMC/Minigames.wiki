@@ -1,8 +1,6 @@
----
-title: Minigame Signs
-permalink: wiki/Minigame_Signs/
-layout: wiki
----
+Minigame Signs
+==============
+
 
 Minigames has been built mainly around the use of special signs. Some of
 these signs are required to play specific Minigames. Some of these signs
@@ -12,12 +10,12 @@ plain and simple. This page is to list all available signs.
 Bet Sign
 --------
 
-![](Betsign.jpg "fig:") The bet sign has two available uses, the first
+![](Betsign.jpg) The bet sign has two available uses, the first
 is to bet specific items against other players upon joining to win. The
 other sign is to bet money against other players upon joining. Item bets
 may only be used for Free For All games, where as money bet signs can be
 used for both Free for All and [Minigame
-Types](/wiki/Minigame_Types "wikilink"). For the case of item bets, the
+Types](Minigame_Types.md). For the case of item bets, the
 winning player receives all bets that have been added to the game. As
 for money bets, if the game is Free for All, the winning player receives
 all the money that was bet, but in the case of the Teams Minigame Type,
@@ -26,8 +24,8 @@ the money is split between the winning team.
 Checkpoint Sign
 ---------------
 
-![](Checkpoint.jpg "fig:") Checkpoint signs can be used in all [Minigame
-Types](/wiki/Minigame_Types "wikilink"), though if the game is Free for All or
+![](Checkpoint.jpg "fig:") Checkpoint signs can be used in all
+[Minigame Types](Minigame_Types.md), though if the game is Free for All or
 Teams, checkpoint use must be enabled. Checkpoint signs set a respawn
 position for the player that used the sign. The player can then return
 to this point by using the revert command (*/minigame revert*).
@@ -35,8 +33,8 @@ to this point by using the revert command (*/minigame revert*).
 Finish Sign
 -----------
 
-![](Finishsigns.jpg "fig:") Finish signs can be used in all [Minigame
-Types](/wiki/Minigame_Types "wikilink"), though singleplayer is where this
+![](Finishsigns.jpg "fig:") Finish signs can be used in all
+[Minigame Types](Minigame_Types.md), though singleplayer is where this
 sign is most commonly used. The sign can be used in Free for All and
 Teams, but the main reason for this would be to create a race Minigame.
 
@@ -58,7 +56,7 @@ For the usage in Singleplayer, the sign must be added to the flags
 portion of the Minigame. This can be accessed via command or via the
 menu. The command for this is:
 
-`/minigame set `<Minigame>` flags add `<FlagName>
+`/minigame set <Minigame> flags add <FlagName>'`
 
 The name can then be put onto the third line of the Flag Sign.
 

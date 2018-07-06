@@ -1,8 +1,5 @@
----
-title: Minigame Types
-permalink: wiki/Minigame_Types/
-layout: wiki
----
+ Minigame Types
+===============
 
 A Minigame type is the main part of Minigames. Setting this will
 determine how the Minigame is played. Currently there are 4 types of
@@ -43,14 +40,14 @@ and Teams Minigame Types. Adding teams to minigame would make it works
 as old Team type, while not adding would work like old FFA Type.
 
 You can set this game type ingame by typing:
-`/minigame set `<Minigame>` type Multiplayer`
+`/minigame set <Minigame> type Multiplayer`
 
 Free For All(Old)
 -----------------
 
 **Free For All** (FFA) is the second Minigame type available. This is
 your standard deathmatch type usually based around PVP. [Score
-Types](/wiki/Score_Types "wikilink") may be used with this Minigame type but
+Types](Score_Types.md) may be used with this Minigame type but
 are not required. As of Minigames 1.6.0, this game type must be used to
 create race Minigames.
 
@@ -59,7 +56,7 @@ within the Minigame will be restored back to the way the Minigame was
 before it started.
 
 You can set this game type ingame by typing:
-`/minigame set `<Minigame>` type FREE_FOR_ALL`
+`/minigame set <Minigame> type FREE_FOR_ALL`
 
 Teams(Old)
 ----------
@@ -68,7 +65,7 @@ Teams(Old)
 use Minecraft's built in score boards and teams, allowing for server
 update without the loss of this game type.
 
-There are several [Score Types](/wiki/Score_Types "wikilink") that can be used
+There are several [Score Types](Score_Types.md) that can be used
 in this game type, allowing for CTF, infection and deathmatch. Also
 lives can be set so you can make a game of last team standing.
 
@@ -97,4 +94,4 @@ treasure. In this case, there was no item rarity or groups so many items
 had to be added to be considered common.
 
 You can set this game type ingame by typing:
-`/minigame set `<Minigame>` type TREASURE_HUNT`
+`/minigame set <Minigame> type TREASURE_HUNT`
