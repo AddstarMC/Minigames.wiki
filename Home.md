@@ -20,15 +20,15 @@ each Minigame individually, so they are all completely customisable.
 
  | The Basics |  | |
  |----------------------|--------------------------------|----------------|
- | [Minigame Types](Minigame-Types.md) | [Minigame Tool](Minigame-Tool.md) | [Score Types](Score-Types.md) |
- | [Minigame Signs](Minigame-Signs.md) | [Commands](Commands.md) | [Permissions](Permissions.md) |
- | [Menu System](Menu-System.md)       | [Minigame Regeneration](Minigame-Regeneration.md) |                                          |
+ | [Minigame Types](Minigame-Types) | [Minigame Tool](Minigame-Tool) | [Score Types](Score-Types) |
+ | [Minigame Signs](Minigame-Signs) | [Commands](Commands) | [Permissions](Permissions) |
+ | [Menu System](Menu-System)       | [Minigame Regeneration](Minigame-Regeneration) | |
 
   | Tutorials |                        |
   |------------------|------------------------|
-  | [Introduction to Creating Minigames](Introduction-to-Creating-Minigames.md) | [Infection Tutorial](Infection-Tutorial.md)         |
-  | [Race Tutorial](Race-Tutorial.md) | [Treasure Hunt Tutorial](Treasure-Hunt-Tutorial.md) |
-  | [Regions and Nodes Tutorial](Regions-and-Nodes-Tutorial.md) |                                                                |
+  | [Introduction to Creating Minigames](Introduction-to-Creating-Minigames) | [Infection Tutorial](Infection-Tutorial)  |
+  | [Race Tutorial](Race-Tutorial) | [Treasure Hunt Tutorial](Treasure-Hunt-Tutorial) |
+  | [Regions and Nodes Tutorial](Regions-and-Nodes-Tutorial) |                                                                |
 
 ##### Useful Links
 Source code is [Available on GitHub](https://github.com/AddstarMC/Minigames)

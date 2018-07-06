@@ -1,9 +1,5 @@
----
-title: Permissions
-permalink: wiki/Permissions/
-layout: wiki
----
-
+Permissions
+===========
 Most of the permissions you will need are on the commands page. However
 there are a few permissions that are not related to commands. Only these
 permissions are listed here, as the list would be too long to look

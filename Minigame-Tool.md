@@ -1,15 +1,11 @@
----
-title: Minigame Tool
-permalink: wiki/Minigame_Tool/
-layout: wiki
----
-
+Minigame Tool
+=============
 One of the new features that was added in Minigames 1.6.0 is the
 Minigame tool. This was created in the purpose of simplifying location
 selections, instead of complicated commands with no visual help. The
 Minigame tool has the following modes, each can be selected via:
 
-`/minigame tool `<Mode>
+`/minigame tool <Mode>`
 
 -   Start
 -   End

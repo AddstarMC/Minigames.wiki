@@ -1,8 +1,6 @@
----
-title: Loadouts
-permalink: wiki/Loadouts/
-layout: wiki
----
+Loadouts
+========
+
 
 The loadouts are the items that are given to the player when they join a
 Minigame. The items can be set out in any way you like, as it is
@@ -12,8 +10,8 @@ contain special settings that can be applied per loadout.
 
 The Loadout Menu
 ----------------
+![](images\LoadoutSlots.jpg)
 
-<img src="LoadoutSlots.jpg" title="fig:The Loadout slots in the menu" alt="The Loadout slots in the menu" width="200" />
 The loadout menu is a new feature in 1.6.0 and is now the only way to
 customise a loadout. The feature of the loadout menu is being able to
 assign items to any slot you wish. This includes adding a block to the
@@ -42,8 +40,7 @@ Adding Additional Loadouts
 
 In addition to the default loadout, you can add other loadouts to a
 Minigame. These must all be named individually. An additional loadout
-can only be equipped by using a [Loadout
-Sign](/wiki/Minigame_Signs "wikilink"), currently there is no other way to
+can only be equipped by using a [Loadout Sign](Minigame-Signs), currently there is no other way to
 select them.
 
 ### Special Loadouts
@@ -63,8 +60,7 @@ Global Loadouts
 ---------------
 
 Global Loadouts are not assigned to a specific Minigame, rather can be
-assigned to all Minigames (as long as a [Loadout
-Sign](/wiki/Minigame_Signs "wikilink") can select them). To access the global
+assigned to all Minigames (as long as a [Loadout Sign](Minigame-Signs) can select them). To access the global
 loadouts, issue the following command:
 
 `/minigame globalloadout`

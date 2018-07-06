@@ -47,7 +47,7 @@ Free For All(Old)
 
 **Free For All** (FFA) is the second Minigame type available. This is
 your standard deathmatch type usually based around PVP. [Score
-Types](Score_Types.md) may be used with this Minigame type but
+Types](Score-Types) may be used with this Minigame type but
 are not required. As of Minigames 1.6.0, this game type must be used to
 create race Minigames.
 
@@ -65,7 +65,7 @@ Teams(Old)
 use Minecraft's built in score boards and teams, allowing for server
 update without the loss of this game type.
 
-There are several [Score Types](Score_Types.md) that can be used
+There are several [Score Types](Score-Types.md) that can be used
 in this game type, allowing for CTF, infection and deathmatch. Also
 lives can be set so you can make a game of last team standing.
 

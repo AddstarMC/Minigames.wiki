@@ -72,7 +72,7 @@ Rewards
 
 ### Add Reward
 
-Adding [Rewards](/wiki/Rewards "wikilink") is achieved easily using this menu
+Adding [Rewards](Rewards) is achieved easily using this menu
 item. You can select any item from your inventory and click on this menu
 item (with the item picked up on your cursor) to add it to the rewards
 section. This can include enchanted items, items modified with lore and
@@ -95,7 +95,7 @@ confirmation in chat).
 
 ### Add Reward Group
 
-Adding [reward groups](/wiki/Rewards "wikilink") act similarly to rewards, but
+Adding [reward groups](Rewards) act similarly to rewards, but
 aren't clicked with an item.
 
 **Left Click:** Add a reward group (name of group must be entered into
@@ -123,7 +123,7 @@ syntax:
 *PotionName, level, duration (duration can be “inf”)*
 
 *Inf* means a potion effect will be infinite. For a list of potion
-effect names, see [Potion Effects](/wiki/Potion_Effects "wikilink").
+effect names, see [Potion Effects](Potion-Effects).
 
 **Left Click:** Add potion effect.
 

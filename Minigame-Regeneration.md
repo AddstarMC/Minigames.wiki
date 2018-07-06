@@ -1,8 +1,5 @@
----
 title: Minigame Regeneration
-permalink: wiki/Minigame_Regeneration/
-layout: wiki
----
+============================
 
 Minigames 1.6.2+
 ----------------
@@ -52,17 +49,15 @@ Since these can be triggered with redstone, they will not regen
 automatically without a regeneration area from advanced regeneration.
 However applying a restore block setting to them will make sure they're
 recorded for every game without the use of this larger restore. Restore
-blocks can be assigned either by the [Minigame
-Tool](/wiki/Minigame_Tool "wikilink") or using the set
-[command](/wiki/Commands "wikilink").
+blocks can be assigned either by the [Minigame Tool](Minigame-Tool) or using the set
+[command](Commands).
 
 ### Advanced Regeneration
 
 Advanced regeneration as of 1.6.2 is a fairly complicated regeneration.
 For this to be used, a Minigame must have a regeneration area set up,
-this can be done either by using the [Minigame
-Tool](/wiki/Minigame_Tool "wikilink") or using the set
-[command](/wiki/Commands "wikilink") for creating regeneration areas. What
+this can be done either by using the [Minigame Tool](Minigame-Tool) or using the set
+[command](Commands) for creating regeneration areas. What
 advanced regeneration does is record the entire area selected by the
 regeneration area and store it so it can be referenced when the game
 ends. Once the game is over, the restoration process will begin. The
@@ -95,7 +90,7 @@ Minigame edit menu or using a set command.
 
 #### Demonstration Video
 
-<http://youtu.be/NrwbxIFHXIA>
+[![Demonstration Video](https://img.youtube.com/vi/NrwbxIFHXIA/1.jpg)](http://youtu.be/NrwbxIFHXIA)
 
 Pre Minigames 1.6.2
 -------------------
@@ -134,7 +129,7 @@ control when a TNT block is about to be ignited.
 
 To create a restore block, stand on the block and type:
 
-`/minigame set `<Minigame_Name>` restoreblock add `<Name>
+`/minigame set <Minigame_Name> restoreblock add <Name>`
 
 This will add a restore block to the Minigame using the name specified.
 This is not the name of the block you wish to add, this is just a
@@ -151,10 +146,10 @@ be used for things like fire, lava and water spread, tree growth, leaf
 decay and more. To create a regeneration area, stand at the top most
 corner of an arena and type:
 
-`/minigame set `<Minigame_Name>` regenarea 1`
+`/minigame set <Minigame_Name> regenarea 1`
 
 Then stand at the furthermost bottom corner and type:
 
-`/minigame set `<Minigame_Name>` regenarea 2`
+`/minigame set <Minigame_Name> regenarea 2`
 
 You've now created a regeneration area around your Minigame.

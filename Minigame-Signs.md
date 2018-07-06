@@ -10,7 +10,7 @@ plain and simple. This page is to list all available signs.
 Bet Sign
 --------
 
-![](Betsign.jpg) The bet sign has two available uses, the first
+![](images/Betsign.jpg) The bet sign has two available uses, the first
 is to bet specific items against other players upon joining to win. The
 other sign is to bet money against other players upon joining. Item bets
 may only be used for Free For All games, where as money bet signs can be

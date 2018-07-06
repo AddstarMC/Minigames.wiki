@@ -1,13 +1,10 @@
----
-title: Infection Tutorial
-permalink: wiki/Infection_Tutorial/
-layout: wiki
----
+Infection Tutorial
+==================
+
 
 This tutorial walks you through creating an Infection game (which uses a
 game mechanic based off zombie games). Before starting this tutorial,
-please read the tutorial [Introduction to Creating
-Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink"). This will
+please read the tutorial [Introduction to Creating Minigames](Introduction-to-Creating-Minigames). This will
 tell you the basics of setting up a Minigame.
 
 Step 1: Preparing the Minigame
@@ -19,9 +16,8 @@ type “Infection”. To do this use the following commands:
 
 `/minigame create MyInfectionMinigame multiplayer`
 
-Alternatively, you can use the Minigame Menu to set the [Minigame
-Type](/wiki/Minigame_Types "wikilink") and [Score
-Type](/wiki/Score_Types "wikilink"). (`/minigame edit MyInfectionMinigame`)
+Alternatively, you can use the Minigame Menu to set the [Minigame Type](Minigame-Types) and
+[Score Type](Score-Types). (`/minigame edit MyInfectionMinigame`)
 
 `/minigame set MyInfectionMinigame scoretype infection`
 
@@ -30,8 +26,7 @@ Step 2: Set up the required locations
 
 For an infection Minigame, you require a lobby, team start locations, a
 quit position and an end position. To learn about setting these up,
-follow the [Introduction to Creating
-Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") tutorial. It
+follow the [Introduction to Creating Minigames](Introduction-to-Creating-Minigames) tutorial. It
 is suggested you use team specific spawn points so the infected won't
 start next to survivors.
 
@@ -48,7 +43,7 @@ survivors with a weak knockback sword and about 24 arrows. For the
 infected, I gave them a powerful 2 hit diamond sword with an unlimited
 potion of swiftness 2 and unlimited jump boost 2.
 
-Visit the [Loadouts](/wiki/Loadouts "wikilink") page for more information on
+Visit the [Loadouts](Loadouts) page for more information on
 configuring loadouts.
 
 Step 4: Game specific settings
@@ -62,7 +57,7 @@ do this do:
 
 And you will also need a timer for the survivors to win. To do this, you
 can change the Timer option in the Minigame Menu (see [Menu
-System](/wiki/Menu_System "wikilink") for details on using the timer options),
+System](Menu-System) for details on using the timer options),
 or execute the following command:
 
 `/minigame set MyInfectionMinigame timer <time length>`
@@ -86,15 +81,15 @@ Infected.
 
 There are also lots of options that can be changed within Infection, you
 can browse through the Minigame Menu and see what there is available or
-look through `/minigame info `<Minigame>.
+look through `/minigame info <Minigame>`.
 
 Using the Preset
 ----------------
 
 Alternatively there is a preset to auto configure Infection. This adds
 the settings above all in one command and auto configures the
-[loadouts](loadouts "wikilink"). The command is as follows:
+[loadouts](loadouts). The command is as follows:
 
-`/minigame set `<Minigame>` preset Infection`
+`/minigame set <Minigame> preset Infection`
 
 The only thing left to set up is the spawn points and other locations.

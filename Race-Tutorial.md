@@ -1,11 +1,9 @@
----
-title: Race Tutorial
-permalink: wiki/Race_Tutorial/
-layout: wiki
----
+Race Tutorial
+=============
+
 
 Race Minigames as of 1.6 are different to set up. Originally there was a
-[Minigame Type](/wiki/Minigame_Types "wikilink") dedicated to this, but it has
+[Minigame Type](Minigame-Types) dedicated to this, but it has
 been changed to use either Free for All or Teams, depending on how you
 want to set up your race. It is planned to make team race games a bit
 more complicated in the future, but for now, they act very similar to
@@ -16,7 +14,7 @@ Step 1: Preparing the game
 --------------------------
 
 Please make sure you have read over [Introduction to Creating
-Minigames](/wiki/Introduction_to_Creating_Minigames "wikilink") before
+Minigames](Introduction-to-Creating-Minigames) before
 following this tutorial. It will tell you the basics of preparing a
 Minigame. Once you have a Minigame created, continue onto the next step.
 
@@ -24,24 +22,24 @@ Step 2: Setting the Type
 ------------------------
 
 You'll need to set the type to Free for all (or teams if you so desire).
-You can do this via the Minigame Menu (`/minigame edit `<MinigameName>)
+You can do this via the Minigame Menu (`/minigame edit <MinigameName>`)
 and selecting the desired Minigame Type. (For more info on the menu
-options, see [Menu System](/wiki/Menu_System "wikilink")).
+options, see [Menu System](Menu-System)).
 
 Alternatively, execute the following command:
 
-`/minigame set `<MinigameName>` type multiplayer`
+`/minigame set <MinigameName> type multiplayer`
 
 For race, it is best to use the score type “custom”. You can also set
 this via the Minigame Menu or by executing the following command:
 
-`/minigame set `<MinigameName>` scoretype custom`
+`/minigame set <MinigameName> scoretype custom`
 
 Now if you were to join a game with just these settings, the game would
 report a “Score to Win”. To remove this message, set the max score to 0.
 You can do this via the Minigame Menu or by executing this command:
 
-`/minigame set `<MinigameName>` maxscore 0`
+`/minigame set <MinigameName> maxscore 0`
 
 Step 3: Allowing checkpoints and reverting
 ------------------------------------------
@@ -52,15 +50,14 @@ You can do this via the Minigame Menu under the player settings,
 changing *Enable Multiplayer Checkpoints* to true, or you can execute
 the following command:
 
-`/minigame set `<MinigameName>` mpcheckpoints true`
+`/minigame set <MinigameName> mpcheckpoints true`
 
 Step 4: Setting up signs
 ------------------------
 
 For players to win a race game, they require a Finish sign. You can also
 have checkpoint signs for players to use when they reach a point. For
-information on setting up these signs, see [Minigame
-Signs](/wiki/Minigame_Signs "wikilink").
+information on setting up these signs, see [Minigame Signs](Minigame-Signs).
 
 Conclusion
 ----------

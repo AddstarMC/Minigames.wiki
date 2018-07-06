@@ -1,8 +1,5 @@
----
-title: Localizations
-permalink: wiki/Localizations/
-layout: wiki
----
+Localizations
+=============
 
 With Minigames 1.6.0, you can now add your own language to Minigames.
 Please note, this currently does not include signs and only a few of the

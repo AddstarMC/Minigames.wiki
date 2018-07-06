@@ -1,9 +1,5 @@
----
-title: Potion Effects
-permalink: wiki/Potion_Effects/
-layout: wiki
----
-
+Potion Effects
+==============
 As of a recent Bukkit change, potion effect IDs have been removed. The
 reasons for this is because of changes in Minecraft 1.7, where IDs in
 general are being removed.

@@ -1,10 +1,7 @@
----
-title: Regions and Nodes Tutorial
-permalink: wiki/Regions_and_Nodes_Tutorial/
-layout: wiki
----
+Regions and Nodes Tutorial
+==========================
 
-<youtube>poVf9YzKEMc</youtube> By
+[![](https://img.youtube.com/vi/poVf9YzKEMc/1.jpg)](https://youtu.be/poVf9YzKEMc) By
 [AddstarMC](https://www.youtube.com/channel/UCeyC_PEu6BTFW9OM-Yv9KpA)
 
 For server version 1.12, you probabbly downloaded .zip package, which
