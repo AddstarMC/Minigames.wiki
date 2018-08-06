@@ -29,6 +29,11 @@ each Minigame individually, so they are all completely customisable.
   | [Introduction to Creating Minigames](Introduction-to-Creating-Minigames) | [Infection Tutorial](Infection-Tutorial)  |
   | [Race Tutorial](Race-Tutorial) | [Treasure Hunt Tutorial](Treasure-Hunt-Tutorial) |
   | [Regions and Nodes Tutorial](Regions-and-Nodes-Tutorial) |                                                                |
+##### Updating to 1.13
+It is highly likely some games will need fixing after updating.
+1. Ensure all your games are fully restored before shutting down.  Backup data will not work properly. Make config backups.
+
+2. SwapBlockActions and SetBlockActions will require updating after the restore if they used special data.
 
 ##### Useful Links
 Source code is [Available on GitHub](https://github.com/AddstarMC/Minigames)
