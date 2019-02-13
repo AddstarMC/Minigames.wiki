@@ -22,7 +22,7 @@ each Minigame individually, so they are all completely customisable.
  |----------------------|--------------------------------|----------------|
  | [Minigame Types](Minigame-Types) | [Minigame Tool](Minigame-Tool) | [Score Types](Score-Types) |
  | [Minigame Signs](Minigame-Signs) | [Commands](Commands) | [Permissions](Permissions) |
- | [Menu System](Menu-System)       | [Minigame Regeneration](Minigame-Regeneration) | |
+ | [Menu System](Menu-System)       | [Minigame Regeneration](Minigame-Regeneration) |[Minigame Modules](Minigame-Modules) |
 
   | Tutorials |                        |
   |------------------|------------------------|

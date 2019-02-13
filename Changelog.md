@@ -1,6 +1,10 @@
 Changelog
 =========
 
+##Minigames 1.13
+
+###Minigames 1.13.1
+
 This page shows a complete changelog of Minigames since it was released.
 
 Minigames 1.12
