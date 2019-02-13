@@ -4,7 +4,7 @@ Some are used compulsorarily for all minigames ie the LobbySettings module other
 are used when you enable certain mechanics. ie CTF Module or Juggernaut module 
 And some can be used if you wish ie Loudout Module
 
-###Resource Pack Module
+###Resource Pack Module (since 1.13.1)
 
 The resource pack module is optional.  Games can enable it and and the player will be sent a resource pack
 they can will automatically download and use while playing that game.  
