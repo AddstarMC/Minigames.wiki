@@ -12,7 +12,7 @@ example:
 Will list aliases and all the sub commands available. As of 1.6, the set
 commands are not needed. All Minigame changes can be accomplished via
 the Minigame edit menu or using the [Minigame
-Tool](/wiki/Minigame_Tool "wikilink"), letting you create Minigames a lot
+Tool](Minigame_Tool), letting you create Minigames a lot
 easier.
 
 General Commands
