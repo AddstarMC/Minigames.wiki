@@ -29,7 +29,7 @@ each Minigame individually, so they are all completely customisable.
   | [Introduction to Creating Minigames](Introduction-to-Creating-Minigames) | [Infection Tutorial](Infection-Tutorial)  |
   | [Race Tutorial](Race-Tutorial) | [Treasure Hunt Tutorial](Treasure-Hunt-Tutorial) |
   | [Regions and Nodes Tutorial](Regions-and-Nodes-Tutorial) |                                                                |
-##### Updating to 1.13
+##### Updating to 1.15
 It is highly likely some games will need fixing after updating.
 1. Ensure all your games are fully restored before shutting down.  Backup data will not work properly. Make config backups.
 
@@ -46,4 +46,6 @@ Source code is [Available on GitHub](https://github.com/AddstarMC/Minigames)
 ##### Download Info
  *Releases on GitHub:* [Minigames 1.12](https://github.com/AddstarMC/Minigames/releases)
  *Versions on Spigot:* [Minigames 1.12](https://www.spigotmc.org/resources/minigames.19687/history)
-
+##### Support
+Minigames support is now available on the M.O.S.S discord Server Please [click here](https://discord.gg/zuXvGjv) for an
+ invite.  The M.O.S.S community is a great resource for the MC community.
